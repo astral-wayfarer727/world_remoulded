@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "world_remoulded:block/packed_snow",
+    "side": "world_remoulded:block/packed_snow",
+    "top": "world_remoulded:block/packed_snow"
+  }
+}

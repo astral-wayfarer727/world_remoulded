@@ -1,0 +1,48 @@
+{
+  "block.world_remoulded.cobbled_granite": "Cobbled Granite",
+  "block.world_remoulded.cobbled_granite_stairs": "Cobbled Granite Stairs",
+  "block.world_remoulded.cobbled_granite_slab": "Cobbled Granite Slab",
+  "block.world_remoulded.cobbled_granite_wall": "Cobbled Granite Wall",
+
+  "block.world_remoulded.cobbled_diorite": "Cobbled Diorite",
+  "block.world_remoulded.cobbled_diorite_stairs": "Cobbled Diorite Stairs",
+  "block.world_remoulded.cobbled_diorite_slab": "Cobbled Diorite Slab",
+  "block.world_remoulded.cobbled_diorite_wall": "Cobbled Diorite Wall",
+
+  "block.world_remoulded.cobbled_andesite": "Cobbled Andesite",
+  "block.world_remoulded.cobbled_andesite_stairs": "Cobbled Andesite Stairs",
+  "block.world_remoulded.cobbled_andesite_slab": "Cobbled Andesite Slab",
+  "block.world_remoulded.cobbled_andesite_wall": "Cobbled Andesite Wall",
+
+
+  "block.world_remoulded.granite_bricks": "Granite Bricks",
+  "block.world_remoulded.granite_brick_stairs": "Granite Brick Stairs",
+  "block.world_remoulded.granite_brick_slab": "Granite Brick Slab",
+  "block.world_remoulded.granite_brick_wall": "Granite Brick Wall",
+
+  "block.world_remoulded.diorite_bricks": "Diorite Bricks",
+  "block.world_remoulded.diorite_brick_stairs": "Diorite Brick Stairs",
+  "block.world_remoulded.diorite_brick_slab": "Diorite Brick Slab",
+  "block.world_remoulded.diorite_brick_wall": "Diorite Brick Wall",
+
+  "block.world_remoulded.andesite_bricks": "Andesite Bricks",
+  "block.world_remoulded.andesite_brick_stairs": "Andesite Brick Stairs",
+  "block.world_remoulded.andesite_brick_slab": "Andesite Brick Slab",
+  "block.world_remoulded.andesite_brick_wall": "Andesite Brick Wall",
+
+
+  "block.world_remoulded.packed_snow": "Packed Snow",
+  "block.world_remoulded.packed_snow_stairs": "Packed Snow Stairs",
+  "block.world_remoulded.packed_snow_slab": "Packed Snow Slab",
+  "block.world_remoulded.packed_snow_wall": "Packed Snow Wall",
+
+  "block.world_remoulded.cut_packed_ice": "Cut Packed Ice",
+  "block.world_remoulded.cut_packed_ice_stairs": "Cut Packed Ice Stairs",
+  "block.world_remoulded.cut_packed_ice_slab": "Cut Packed Ice Slab",
+  "block.world_remoulded.cut_packed_ice_wall": "Cut Packed Ice Wall",
+
+  "block.world_remoulded.cut_blue_ice": "Cut Blue Ice",
+  "block.world_remoulded.cut_blue_ice_stairs": "Cut Blue Ice Stairs",
+  "block.world_remoulded.cut_blue_ice_slab": "Cut Blue Ice Slab",
+  "block.world_remoulded.cut_blue_ice_wall": "Cut Blue Ice Wall"
+}

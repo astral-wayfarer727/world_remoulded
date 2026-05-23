@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "world_remoulded:granite_bricks",
+  "result": {
+    "id": "world_remoulded:granite_brick_wall"
+  }
+}

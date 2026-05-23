@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "world_remoulded:diorite_bricks"
+  },
+  "result": {
+    "id": "world_remoulded:diorite_brick_wall",
+    "count": 6
+  }
+}

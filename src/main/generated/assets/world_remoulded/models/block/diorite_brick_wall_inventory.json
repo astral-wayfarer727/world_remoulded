@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "world_remoulded:block/diorite_bricks"
+  }
+}

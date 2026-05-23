@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "world_remoulded:cut_blue_ice",
+  "result": {
+    "id": "world_remoulded:cut_blue_ice_stairs"
+  }
+}

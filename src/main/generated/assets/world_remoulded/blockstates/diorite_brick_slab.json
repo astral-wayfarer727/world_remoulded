@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "world_remoulded:block/diorite_brick_slab"
+    },
+    "type=double": {
+      "model": "world_remoulded:block/diorite_bricks"
+    },
+    "type=top": {
+      "model": "world_remoulded:block/diorite_brick_slab_top"
+    }
+  }
+}

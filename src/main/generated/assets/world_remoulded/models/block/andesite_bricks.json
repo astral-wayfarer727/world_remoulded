@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "world_remoulded:block/andesite_bricks"
+  }
+}

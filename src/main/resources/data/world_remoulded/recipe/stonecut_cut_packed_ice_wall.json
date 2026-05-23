@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "world_remoulded:cut_packed_ice",
+  "result": {
+    "id": "world_remoulded:cut_packed_ice_wall"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "world_remoulded:cobbled_diorite",
+  "result": {
+    "id": "world_remoulded:cobbled_diorite_wall"
+  }
+}

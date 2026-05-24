@@ -19,9 +19,7 @@
     },
     "minecraft:visual/sky_color": "#7ba4ff"
   },
-  "carvers": [
-    "minecraft:cave_extra_underground"
-  ],
+  "carvers": [],
   "downfall": 0.5,
   "effects": {
     "water_color": "#3f76e4"

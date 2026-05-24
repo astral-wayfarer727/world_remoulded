@@ -1,15 +1,15 @@
 {
 	"schemaVersion": 1,
 	"id": "world_remoulded",
-	"version": "1.0.0",
+	"version": "0.1.0a",
 	"name": "World Remoulded",
 	"description": "Bringing back whimsical World Gen, along with other changes intended to be played as a part of Minecraft Reshaped",
 	"authors": [
 		"Astral Wayfarer"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://modrinth.com/mod/world-remoulded",
+		"sources": "https://github.com/astral-wayfarer727/world_remoulded"
 	},
 	"license": "MIT",
 	"icon": "assets/world_remoulded/icon.png",

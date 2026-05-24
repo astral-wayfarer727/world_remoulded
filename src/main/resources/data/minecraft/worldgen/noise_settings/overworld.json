@@ -21,8 +21,8 @@
     "barrier": {
       "type": "minecraft:noise",
       "noise": "minecraft:aquifer_barrier",
-      "xz_scale": 1.0,
-      "y_scale": 0.5
+      "xz_scale": 100,
+      "y_scale": 100
     },
     "continents": "minecraft:overworld/continents",
     "depth": "minecraft:overworld/depth",
@@ -298,7 +298,7 @@
           }
         },
         "max": 320.0,
-        "min": -40.0
+        "min": 40.0
       }
     },
     "ridges": "minecraft:overworld/ridges",

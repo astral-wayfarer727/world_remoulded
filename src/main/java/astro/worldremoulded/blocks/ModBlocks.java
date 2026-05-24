@@ -92,39 +92,6 @@ public class ModBlocks {
     public static WallBlock ANDESITE_BRICK_WALL = (WallBlock) register("andesite_brick_wall",
             WallBlock::new, Block.Settings.copy(ANDESITE_BRICKS));
 
-
-    //Snow and Ice related blocks
-    public static Block PACKED_SNOW = register("packed_snow",
-            Block::new, AbstractBlock.Settings.create().mapColor(MapColor.WHITE).requiresTool().strength(0.5F).sounds(BlockSoundGroup.SNOW));
-    public static Block PACKED_SNOW_STAIRS = register("packed_snow_stairs",
-            settings -> new StairsBlock(PACKED_SNOW.getDefaultState(), settings),
-            Block.Settings.copy(PACKED_SNOW));
-    public static SlabBlock PACKED_SNOW_SLAB = (SlabBlock) register("packed_snow_slab",
-            SlabBlock::new, Block.Settings.copy(PACKED_SNOW));
-    public static WallBlock PACKED_SNOW_WALL = (WallBlock) register("packed_snow_wall",
-            WallBlock::new, Block.Settings.copy(PACKED_SNOW));
-
-    public static Block CUT_PACKED_ICE = register("cut_packed_ice",
-            Block::new, AbstractBlock.Settings.create().mapColor(MapColor.PALE_PURPLE).requiresTool().slipperiness(0.98F).strength(0.5F).sounds(BlockSoundGroup.GLASS));
-    public static Block CUT_PACKED_ICE_STAIRS = register("cut_packed_ice_stairs",
-            settings -> new StairsBlock(CUT_PACKED_ICE.getDefaultState(), settings),
-            Block.Settings.copy(CUT_PACKED_ICE));
-    public static SlabBlock CUT_PACKED_ICE_SLAB = (SlabBlock) register("cut_packed_ice_slab",
-            SlabBlock::new, Block.Settings.copy(CUT_PACKED_ICE));
-    public static WallBlock CUT_PACKED_ICE_WALL = (WallBlock) register("cut_packed_ice_wall",
-            WallBlock::new, Block.Settings.copy(CUT_PACKED_ICE));
-
-
-    public static Block CUT_BLUE_ICE = register("cut_blue_ice",
-            Block::new, AbstractBlock.Settings.create().mapColor(MapColor.PALE_PURPLE).requiresTool().strength(2.8F).slipperiness(0.989F).sounds(BlockSoundGroup.GLASS));
-    public static Block CUT_BLUE_ICE_STAIRS = register("cut_blue_ice_stairs",
-            settings -> new StairsBlock(CUT_BLUE_ICE.getDefaultState(), settings),
-            Block.Settings.copy(CUT_BLUE_ICE));
-    public static SlabBlock CUT_BLUE_ICE_SLAB = (SlabBlock) register("cut_blue_ice_slab",
-            SlabBlock::new, Block.Settings.copy(CUT_BLUE_ICE));
-    public static WallBlock CUT_BLUE_ICE_WALL = (WallBlock) register("cut_blue_ice_wall",
-            WallBlock::new, Block.Settings.copy(CUT_BLUE_ICE));
-
     public static void registerBlocks() {
         WorldRemoulded.LOGGER.info("Registering Blocks for " + WorldRemoulded.MOD_ID);
 
@@ -158,21 +125,6 @@ public class ModBlocks {
             entries.add(ANDESITE_BRICK_STAIRS);
             entries.add(ANDESITE_BRICK_SLAB);
             entries.add(ANDESITE_BRICK_WALL);
-
-            entries.add(PACKED_SNOW);
-            entries.add(PACKED_SNOW_STAIRS);
-            entries.add(PACKED_SNOW_SLAB);
-            entries.add(PACKED_SNOW_WALL);
-
-            entries.add(CUT_PACKED_ICE);
-            entries.add(CUT_PACKED_ICE_STAIRS);
-            entries.add(CUT_PACKED_ICE_SLAB);
-            entries.add(CUT_PACKED_ICE_WALL);
-
-            entries.add(CUT_BLUE_ICE);
-            entries.add(CUT_BLUE_ICE_STAIRS);
-            entries.add(CUT_BLUE_ICE_SLAB);
-            entries.add(CUT_BLUE_ICE_WALL);
         });
     }
 }

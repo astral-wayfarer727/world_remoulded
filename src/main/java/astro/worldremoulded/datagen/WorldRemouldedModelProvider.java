@@ -45,23 +45,6 @@ public class WorldRemouldedModelProvider extends FabricModelProvider {
         andesiteBrickPool.stairs(ModBlocks.ANDESITE_BRICK_STAIRS);
         andesiteBrickPool.slab(ModBlocks.ANDESITE_BRICK_SLAB);
         andesiteBrickPool.wall(ModBlocks.ANDESITE_BRICK_WALL);
-
-
-        //Snow and Ice related blocks
-        BlockStateModelGenerator.BlockTexturePool packedSnowPool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.PACKED_SNOW);
-        packedSnowPool.stairs(ModBlocks.PACKED_SNOW_STAIRS);
-        packedSnowPool.slab(ModBlocks.PACKED_SNOW_SLAB);
-        packedSnowPool.wall(ModBlocks.PACKED_SNOW_WALL);
-
-        BlockStateModelGenerator.BlockTexturePool packedIcePool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.CUT_PACKED_ICE);
-        packedIcePool.stairs(ModBlocks.CUT_PACKED_ICE_STAIRS);
-        packedIcePool.slab(ModBlocks.CUT_PACKED_ICE_SLAB);
-        packedIcePool.wall(ModBlocks.CUT_PACKED_ICE_WALL);
-
-        BlockStateModelGenerator.BlockTexturePool blueIcePool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.CUT_BLUE_ICE);
-        blueIcePool.stairs(ModBlocks.CUT_BLUE_ICE_STAIRS);
-        blueIcePool.slab(ModBlocks.CUT_BLUE_ICE_SLAB);
-        blueIcePool.wall(ModBlocks.CUT_BLUE_ICE_WALL);
     }
 
     @Override

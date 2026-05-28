@@ -1,7 +1,7 @@
 {
 	"schemaVersion": 1,
 	"id": "world_remoulded",
-	"version": "0.1.0a",
+	"version": "0.1.1a",
 	"name": "World Remoulded",
 	"description": "Bringing back whimsical World Gen, along with other changes intended to be played as a part of Minecraft Reshaped",
 	"authors": [

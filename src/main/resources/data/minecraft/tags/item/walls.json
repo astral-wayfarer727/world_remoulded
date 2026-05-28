@@ -5,9 +5,6 @@
     "world_remoulded:cobbled_andesite_wall",
     "world_remoulded:granite_brick_wall",
     "world_remoulded:diorite_brick_wall",
-    "world_remoulded:andesite_brick_wall",
-    "world_remoulded:packed_snow_wall",
-    "world_remoulded:cut_packed_ice_wall",
-    "world_remoulded:cut_blue_ice_wall"
+    "world_remoulded:andesite_brick_wall"
   ]
 }

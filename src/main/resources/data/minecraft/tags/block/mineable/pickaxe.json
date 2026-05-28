@@ -23,14 +23,6 @@
     "world_remoulded:andesite_bricks",
     "world_remoulded:andesite_brick_stairs",
     "world_remoulded:andesite_brick_slab",
-    "world_remoulded:andesite_brick_wall",
-    "world_remoulded:cut_packed_ice",
-    "world_remoulded:cut_packed_ice_stairs",
-    "world_remoulded:cut_packed_ice_slab",
-    "world_remoulded:cut_packed_ice_wall",
-    "world_remoulded:cut_blue_ice",
-    "world_remoulded:cut_blue_ice_stairs",
-    "world_remoulded:cut_blue_ice_slab",
-    "world_remoulded:cut_blue_ice_wall"
+    "world_remoulded:andesite_brick_wall"
   ]
 }

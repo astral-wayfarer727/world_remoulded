@@ -24,7 +24,8 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "minecraft:forest_rock"
     ],
     [
       "minecraft:monster_room",
@@ -63,6 +64,7 @@
     ],
     [
       "minecraft:glow_lichen",
+      "minecraft:patch_tall_grass_2",
       "minecraft:forest_flowers",
       "minecraft:trees_birch_and_oak_leaf_litter",
       "minecraft:patch_bush",

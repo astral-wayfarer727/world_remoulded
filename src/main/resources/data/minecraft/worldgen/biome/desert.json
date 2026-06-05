@@ -27,7 +27,8 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "world_remoulded:granite_rock"
     ],
     [
       "minecraft:fossil_upper",
@@ -79,7 +80,6 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane_desert",
-      "minecraft:patch_pumpkin",
       "minecraft:patch_cactus_desert"
     ],
     [

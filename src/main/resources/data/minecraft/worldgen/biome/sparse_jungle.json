@@ -24,7 +24,8 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "world_remoulded:andesite_rock"
     ],
     [
       "minecraft:monster_room",

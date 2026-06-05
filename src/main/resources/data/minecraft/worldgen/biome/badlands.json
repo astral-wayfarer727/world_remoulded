@@ -30,7 +30,8 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "world_remoulded:granite_rock"
     ],
     [
       "minecraft:monster_room",
@@ -78,7 +79,6 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane_badlands",
-      "minecraft:patch_pumpkin",
       "minecraft:patch_cactus_decorated",
       "minecraft:patch_firefly_bush_near_water"
     ],

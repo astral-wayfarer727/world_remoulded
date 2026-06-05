@@ -27,7 +27,8 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "world_remoulded:andesite_rock"
     ],
     [
       "minecraft:monster_room",
@@ -71,6 +72,8 @@
     ],
     [
       "minecraft:glow_lichen",
+      "world_remoulded:cherry_moss_patch_placed",
+      "minecraft:bamboo_light",
       "minecraft:patch_tall_grass_2",
       "minecraft:patch_grass_plain",
       "minecraft:flower_cherry",

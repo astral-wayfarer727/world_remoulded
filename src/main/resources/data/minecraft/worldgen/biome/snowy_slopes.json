@@ -25,7 +25,7 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "minecraft:amethyst_geode"
+      "world_remoulded:emerald_geode"
     ],
     [
       "minecraft:monster_room",
@@ -56,8 +56,6 @@
       "minecraft:ore_lapis_buried",
       "minecraft:ore_copper",
       "minecraft:underwater_magma",
-      "minecraft:disk_sand",
-      "minecraft:disk_clay",
       "minecraft:disk_gravel",
       "minecraft:ore_emerald"
     ],
@@ -68,8 +66,7 @@
       "minecraft:spring_water"
     ],
     [
-      "minecraft:glow_lichen",
-      "minecraft:patch_pumpkin"
+      "minecraft:glow_lichen"
     ],
     [
       "minecraft:freeze_top_layer"

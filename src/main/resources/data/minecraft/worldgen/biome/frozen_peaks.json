@@ -25,7 +25,7 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "minecraft:amethyst_geode"
+      "world_remoulded:emerald_geode"
     ],
     [
       "minecraft:monster_room",
@@ -68,7 +68,8 @@
       "minecraft:spring_water"
     ],
     [
-      "minecraft:glow_lichen"
+      "minecraft:glow_lichen",
+      "world_remoulded:patch_light_blue_rose"
     ],
     [
       "minecraft:freeze_top_layer"

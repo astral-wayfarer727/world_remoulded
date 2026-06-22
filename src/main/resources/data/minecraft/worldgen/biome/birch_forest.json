@@ -16,6 +16,7 @@
   ],
   "downfall": 0.6,
   "effects": {
+    "foliage_color": "#EA9B33",
     "water_color": "#3f76e4"
   },
   "features": [
@@ -71,6 +72,7 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_pumpkin",
+      "world_remoulded:patch_orange_rose",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_firefly_bush_near_water"
     ],

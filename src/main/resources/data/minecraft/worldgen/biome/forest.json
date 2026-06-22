@@ -16,6 +16,8 @@
   ],
   "downfall": 0.8,
   "effects": {
+    "foliage_color": "#66AE25",
+    "grass_color": "#78BF52",
     "water_color": "#3f76e4"
   },
   "features": [
@@ -67,12 +69,12 @@
       "minecraft:patch_tall_grass_2",
       "minecraft:forest_flowers",
       "minecraft:trees_birch_and_oak_leaf_litter",
-      "minecraft:patch_bush",
       "minecraft:flower_default",
       "minecraft:patch_grass_forest",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_pumpkin",
+      "world_remoulded:patch_orange_rose",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_firefly_bush_near_water"
     ],

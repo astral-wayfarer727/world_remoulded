@@ -16,6 +16,9 @@
   ],
   "downfall": 0.8,
   "effects": {
+    "foliage_color": "#83E24F",
+    "dry_foliage_color": "#85873D",
+    "grass_color": "#81E055",
     "water_color": "#3f76e4"
   },
   "features": [

@@ -4,6 +4,8 @@ import astro.worldremoulded.WorldRemoulded;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.block.*;
 import net.minecraft.block.enums.NoteBlockInstrument;
+import net.minecraft.block.piston.PistonBehavior;
+import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.item.ItemGroups;
 import net.minecraft.item.Items;
 import net.minecraft.registry.RegistryKey;
@@ -11,6 +13,8 @@ import net.minecraft.registry.RegistryKeys;
 import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 import org.spongepowered.include.com.google.common.base.Function;
+
+import static net.minecraft.block.Blocks.createFlowerPotSettings;
 
 public class ModBlocks {
 
@@ -92,6 +96,38 @@ public class ModBlocks {
     public static WallBlock ANDESITE_BRICK_WALL = (WallBlock) register("andesite_brick_wall",
             WallBlock::new, Block.Settings.copy(ANDESITE_BRICKS));
 
+
+    //Nostalgic Rare Roses
+    public static Block RED_ROSE = register("red_rose",
+            settings -> new FlowerBlock(StatusEffects.STRENGTH, 7.0F, settings),
+            AbstractBlock.Settings.create().mapColor(MapColor.DARK_GREEN).noCollision().breakInstantly().sounds(BlockSoundGroup.GRASS).offset(AbstractBlock.OffsetType.XZ).pistonBehavior(PistonBehavior.DESTROY));
+    public static Block POTTED_RED_ROSE = register("potted_red_rose", settings -> new FlowerPotBlock(RED_ROSE, settings), createFlowerPotSettings());
+    public static Block ORANGE_ROSE = register("orange_rose",
+            settings -> new FlowerBlock(StatusEffects.HASTE, 7.0F, settings),
+            AbstractBlock.Settings.create().mapColor(MapColor.DARK_GREEN).noCollision().breakInstantly().sounds(BlockSoundGroup.GRASS).offset(AbstractBlock.OffsetType.XZ).pistonBehavior(PistonBehavior.DESTROY));
+    public static Block POTTED_ORANGE_ROSE = register("potted_orange_rose", settings -> new FlowerPotBlock(ORANGE_ROSE, settings), createFlowerPotSettings());
+    public static Block LIME_ROSE = register("lime_rose",
+            settings -> new FlowerBlock(StatusEffects.OOZING, 11.0F, settings),
+            AbstractBlock.Settings.create().mapColor(MapColor.DARK_GREEN).noCollision().breakInstantly().sounds(BlockSoundGroup.GRASS).offset(AbstractBlock.OffsetType.XZ).pistonBehavior(PistonBehavior.DESTROY));
+    public static Block POTTED_LIME_ROSE = register("potted_lime_rose", settings -> new FlowerPotBlock(LIME_ROSE, settings), createFlowerPotSettings());
+    public static Block LIGHT_BLUE_ROSE = register("light_blue_rose",
+            settings -> new FlowerBlock(StatusEffects.SLOW_FALLING, 7.0F, settings),
+            AbstractBlock.Settings.create().mapColor(MapColor.DARK_GREEN).noCollision().breakInstantly().sounds(BlockSoundGroup.GRASS).offset(AbstractBlock.OffsetType.XZ).pistonBehavior(PistonBehavior.DESTROY));
+    public static Block POTTED_LIGHT_BLUE_ROSE = register("potted_light_blue_rose", settings -> new FlowerPotBlock(LIGHT_BLUE_ROSE, settings), createFlowerPotSettings());
+    public static Block PURPLE_ROSE = register("purple_rose",
+            settings -> new FlowerBlock(StatusEffects.LEVITATION, 11.0F, settings),
+            AbstractBlock.Settings.create().mapColor(MapColor.DARK_GREEN).noCollision().breakInstantly().sounds(BlockSoundGroup.GRASS).offset(AbstractBlock.OffsetType.XZ).pistonBehavior(PistonBehavior.DESTROY));
+    public static Block POTTED_PURPLE_ROSE = register("potted_purple_rose", settings -> new FlowerPotBlock(PURPLE_ROSE, settings), createFlowerPotSettings());
+    public static Block PINK_ROSE = register("pink_rose",
+            settings -> new FlowerBlock(StatusEffects.MINING_FATIGUE, 7.0F, settings),
+            AbstractBlock.Settings.create().mapColor(MapColor.DARK_GREEN).noCollision().breakInstantly().sounds(BlockSoundGroup.GRASS).offset(AbstractBlock.OffsetType.XZ).pistonBehavior(PistonBehavior.DESTROY));
+    public static Block POTTED_PINK_ROSE = register("potted_pink_rose", settings -> new FlowerPotBlock(PINK_ROSE, settings), createFlowerPotSettings());
+    public static Block WHITE_ROSE = register("white_rose",
+            settings -> new FlowerBlock(StatusEffects.INVISIBILITY, 11.0F, settings),
+            AbstractBlock.Settings.create().mapColor(MapColor.DARK_GREEN).noCollision().breakInstantly().sounds(BlockSoundGroup.GRASS).offset(AbstractBlock.OffsetType.XZ).pistonBehavior(PistonBehavior.DESTROY));
+    public static Block POTTED_WHITE_ROSE = register("potted_white_rose", settings -> new FlowerPotBlock(WHITE_ROSE, settings), createFlowerPotSettings());
+
+
     public static void registerBlocks() {
         WorldRemoulded.LOGGER.info("Registering Blocks for " + WorldRemoulded.MOD_ID);
 
@@ -125,6 +161,15 @@ public class ModBlocks {
             entries.add(ANDESITE_BRICK_STAIRS);
             entries.add(ANDESITE_BRICK_SLAB);
             entries.add(ANDESITE_BRICK_WALL);
+        });
+        ItemGroupEvents.modifyEntriesEvent(ItemGroups.NATURAL).register(entries -> {
+            entries.add(RED_ROSE);
+            entries.add(ORANGE_ROSE);
+            entries.add(LIME_ROSE);
+            entries.add(LIGHT_BLUE_ROSE);
+            entries.add(PURPLE_ROSE);
+            entries.add(PINK_ROSE);
+            entries.add(WHITE_ROSE);
         });
     }
 }

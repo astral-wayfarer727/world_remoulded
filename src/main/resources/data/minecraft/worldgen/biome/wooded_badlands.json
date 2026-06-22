@@ -62,8 +62,7 @@
       "minecraft:underwater_magma",
       "minecraft:ore_gold_extra",
       "minecraft:disk_sand",
-      "minecraft:disk_clay",
-      "minecraft:disk_gravel"
+      "minecraft:disk_clay"
     ],
     [],
     [
@@ -78,7 +77,6 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane_badlands",
-      "minecraft:patch_pumpkin",
       "minecraft:patch_cactus_decorated",
       "minecraft:patch_firefly_bush_near_water"
     ],

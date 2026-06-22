@@ -28,5 +28,21 @@
   "block.world_remoulded.andesite_bricks": "Andesite Bricks",
   "block.world_remoulded.andesite_brick_stairs": "Andesite Brick Stairs",
   "block.world_remoulded.andesite_brick_slab": "Andesite Brick Slab",
-  "block.world_remoulded.andesite_brick_wall": "Andesite Brick Wall"
+  "block.world_remoulded.andesite_brick_wall": "Andesite Brick Wall",
+
+
+  "block.world_remoulded.red_rose": "Red Rose",
+  "block.world_remoulded.potted_red_rose": "Potted Red Rose",
+  "block.world_remoulded.orange_rose": "Orange Rose",
+  "block.world_remoulded.potted_orange_rose": "Potted Orange Rose",
+  "block.world_remoulded.lime_rose": "Lime Rose",
+  "block.world_remoulded.potted_lime_rose": "Potted Lime Rose",
+  "block.world_remoulded.light_blue_rose": "Light Blue Rose",
+  "block.world_remoulded.potted_light_blue_rose": "Potted Light Blue Rose",
+  "block.world_remoulded.purple_rose": "Purple Rose",
+  "block.world_remoulded.potted_purple_rose": "Potted Purple Rose",
+  "block.world_remoulded.pink_rose": "Pink Rose",
+  "block.world_remoulded.potted_pink_rose": "Potted Pink Rose",
+  "block.world_remoulded.white_rose": "White Rose",
+  "block.world_remoulded.potted_white_rose": "Potted White Rose"
 }

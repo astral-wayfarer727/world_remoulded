@@ -2,7 +2,8 @@
   "attributes": {
     "minecraft:gameplay/can_pillager_patrol_spawn": false,
     "minecraft:gameplay/increased_fire_burnout": true,
-    "minecraft:visual/sky_color": "#5BBFDF"
+    "minecraft:visual/fog_color": "#E0C0F9",
+    "minecraft:visual/sky_color": "#C98FE0"
   },
   "carvers": [
     "minecraft:cave",
@@ -11,7 +12,7 @@
   ],
   "downfall": 1.0,
   "effects": {
-    "water_color": "#3a7a6a"
+    "water_color": "#85589E"
   },
   "features": [
     [],
@@ -63,8 +64,8 @@
       "minecraft:mushroom_island_vegetation",
       "minecraft:brown_mushroom_taiga",
       "minecraft:red_mushroom_taiga",
-      "minecraft:patch_sugar_cane",
-      "minecraft:patch_firefly_bush_near_water"
+      "minecraft:patch_sugar_cane_desert",
+      "world_remoulded:patch_purple_rose"
     ],
     [
       "minecraft:freeze_top_layer"

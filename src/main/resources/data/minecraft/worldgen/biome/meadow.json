@@ -24,7 +24,7 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "minecraft:amethyst_geode"
+      "world_remoulded:emerald_geode"
     ],
     [
       "minecraft:monster_room",
@@ -70,6 +70,7 @@
       "minecraft:patch_bush",
       "minecraft:patch_grass_meadow",
       "minecraft:flower_meadow",
+      "world_remoulded:patch_pink_rose",
       "minecraft:trees_meadow"
     ],
     [

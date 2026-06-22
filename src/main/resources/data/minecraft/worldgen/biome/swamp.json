@@ -23,15 +23,14 @@
   "downfall": 0.9,
   "effects": {
     "dry_foliage_color": "#7b5334",
-    "foliage_color": "#6a7039",
+    "foliage_color": "#6A7039",
     "grass_color_modifier": "swamp",
     "water_color": "#617b64"
   },
   "features": [
     [],
     [
-      "minecraft:lake_lava_underground",
-      "minecraft:lake_lava_surface"
+      "minecraft:lake_lava_underground"
     ],
     [
       "minecraft:amethyst_geode"
@@ -86,7 +85,7 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane_swamp",
-      "minecraft:patch_pumpkin",
+      "world_remoulded:patch_lime_rose",
       "minecraft:patch_firefly_bush_swamp",
       "minecraft:patch_firefly_bush_near_water_swamp",
       "minecraft:seagrass_swamp"

@@ -65,8 +65,7 @@
       "minecraft:ore_copper",
       "minecraft:underwater_magma",
       "minecraft:disk_sand",
-      "minecraft:disk_clay",
-      "minecraft:disk_gravel"
+      "minecraft:disk_clay"
     ],
     [],
     [
@@ -82,6 +81,7 @@
       "minecraft:patch_pumpkin",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_firefly_bush_near_water",
+      "world_remoulded:lukewarm_ocean_vegetation",
       "minecraft:seagrass_deep_warm",
       "minecraft:kelp_warm"
     ],

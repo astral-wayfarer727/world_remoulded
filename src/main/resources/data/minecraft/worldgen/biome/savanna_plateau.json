@@ -11,10 +11,8 @@
   ],
   "downfall": 0.0,
   "effects": {
-    "foliage_color": "#EDBE5A",
-    "grass_color": "#EDBE5A",
-    "minecraft:visual/fog_color": "#C9D9EE",
-    "minecraft:visual/sky_color": "#95AECE",
+    "foliage_color": "#EA9D3F",
+    "grass_color": "#EDA553",
     "water_color": "#45adf2"
   },
   "features": [
@@ -56,8 +54,7 @@
       "minecraft:ore_copper",
       "minecraft:underwater_magma",
       "minecraft:disk_sand",
-      "minecraft:disk_clay",
-      "minecraft:disk_gravel"
+      "minecraft:disk_clay"
     ],
     [],
     [
@@ -73,6 +70,7 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_pumpkin",
+      "world_remoulded:patch_white_rose",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_firefly_bush_near_water"
     ],

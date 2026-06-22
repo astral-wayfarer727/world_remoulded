@@ -17,8 +17,8 @@
   ],
   "downfall": 0.8,
   "effects": {
-    "foliage_color": "#b6db61",
-    "grass_color": "#b6db61",
+    "foliage_color": "#F70C76",
+    "grass_color": "#78BF52",
     "water_color": "#5db7ef"
   },
   "features": [
@@ -27,7 +27,7 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "minecraft:amethyst_geode",
+      "world_remoulded:emerald_geode",
       "world_remoulded:andesite_rock"
     ],
     [
@@ -77,6 +77,7 @@
       "minecraft:patch_tall_grass_2",
       "minecraft:patch_grass_plain",
       "minecraft:flower_cherry",
+      "world_remoulded:patch_pink_rose",
       "minecraft:trees_cherry"
     ],
     [

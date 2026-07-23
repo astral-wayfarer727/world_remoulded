@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:river"
+  ],
+  "replacement": "world_remoulded:cold_river",
+  "parameters": {
+    "temperature": {
+      "min_inclusive": -2.0,
+      "max_inclusive": -0.175
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "world_remoulded:beech_checked",
+    "features": [
+      {
+        "chance": 0.2,
+        "feature": "minecraft:birch_bees_0002"
+      },
+      {
+        "chance": 0.075,
+        "feature": "world_remoulded:small_beech_checked"
+      },
+      {
+        "chance": 0.0125,
+        "feature": "minecraft:fallen_birch_tree"
+      }
+    ]
+  }
+}

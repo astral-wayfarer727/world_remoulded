@@ -27,10 +27,7 @@
     [
       "world_remoulded:emerald_geode"
     ],
-    [
-      "minecraft:monster_room",
-      "minecraft:monster_room_deep"
-    ],
+    [],
     [],
     [],
     [
@@ -38,7 +35,6 @@
       "minecraft:ore_gravel",
       "minecraft:ore_diorite_upper",
       "minecraft:ore_diorite_lower",
-      "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -60,7 +56,9 @@
       "minecraft:ore_emerald"
     ],
     [
-      "minecraft:ore_infested"
+      "minecraft:ore_infested",
+      "world_remoulded:frozen_caves_floor_placed",
+      "world_remoulded:frozen_caves_ceiling_placed"
     ],
     [
       "minecraft:spring_water"

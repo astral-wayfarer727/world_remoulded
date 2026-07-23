@@ -18,6 +18,8 @@
   ],
   "downfall": 0.0,
   "effects": {
+    "foliage_color": "#9e814d",
+    "grass_color": "#90814d",
     "water_color": "#43d5ee"
   },
   "features": [
@@ -32,9 +34,7 @@
     ],
     [
       "minecraft:fossil_upper",
-      "minecraft:fossil_lower",
-      "minecraft:monster_room",
-      "minecraft:monster_room_deep"
+      "minecraft:fossil_lower"
     ],
     [
       "minecraft:desert_well"
@@ -45,7 +45,6 @@
       "minecraft:ore_gravel",
       "minecraft:ore_granite_upper",
       "minecraft:ore_granite_lower",
-      "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -66,12 +65,16 @@
       "minecraft:disk_sand",
       "minecraft:disk_clay"
     ],
-    [],
+    [
+      "world_remoulded:arid_caves_ceiling_placed",
+      "world_remoulded:arid_caves_floor_placed"
+    ],
     [
       "minecraft:spring_lava"
     ],
     [
       "minecraft:glow_lichen",
+      "world_remoulded:trees_desert",
       "minecraft:flower_default",
       "minecraft:patch_grass_badlands",
       "minecraft:patch_dry_grass_desert",

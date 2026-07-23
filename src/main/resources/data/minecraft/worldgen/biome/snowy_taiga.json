@@ -20,10 +20,7 @@
       "minecraft:amethyst_geode",
       "world_remoulded:diorite_rock"
     ],
-    [
-      "minecraft:monster_room",
-      "minecraft:monster_room_deep"
-    ],
+    [],
     [],
     [],
     [
@@ -31,7 +28,6 @@
       "minecraft:ore_gravel",
       "minecraft:ore_diorite_upper",
       "minecraft:ore_diorite_lower",
-      "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -51,7 +47,10 @@
       "minecraft:underwater_magma",
       "minecraft:disk_gravel"
     ],
-    [],
+    [
+      "world_remoulded:frozen_caves_floor_placed",
+      "world_remoulded:frozen_caves_ceiling_placed"
+    ],
     [
       "minecraft:spring_water"
     ],

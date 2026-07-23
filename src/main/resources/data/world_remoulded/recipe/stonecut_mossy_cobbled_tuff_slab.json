@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "world_remoulded:mossy_cobbled_tuff",
+  "result": {
+    "id": "world_remoulded:mossy_cobbled_tuff_slab",
+    "count": 2
+  }
+}

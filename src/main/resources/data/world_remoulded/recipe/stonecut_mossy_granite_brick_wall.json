@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "world_remoulded:mossy_granite_bricks",
+  "result": {
+    "id": "world_remoulded:mossy_granite_brick_wall"
+  }
+}

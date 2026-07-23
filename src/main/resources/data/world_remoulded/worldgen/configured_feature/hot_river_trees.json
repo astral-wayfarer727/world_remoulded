@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "world_remoulded:small_beach_jungle_checked",
+    "features": [
+      {
+        "chance": 0.4,
+        "feature": "minecraft:jungle_bush"
+      },
+      {
+        "chance": 0.3,
+        "feature": "world_remoulded:beach_jungle_checked"
+      }
+    ]
+  }
+}

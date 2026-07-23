@@ -1,0 +1,12 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": "#world_remoulded:isnt_deep_dark",
+  "replacement": "world_remoulded:caverns",
+  "parameters": {
+    "minecraft:y": {
+      "min_inclusive": -64,
+      "max_inclusive": -32
+    }
+  }
+}

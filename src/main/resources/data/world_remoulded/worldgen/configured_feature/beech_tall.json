@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "world_remoulded:super_beech_checked",
+    "features": [
+      {
+        "chance": 0.00625,
+        "feature": "minecraft:fallen_super_birch_tree"
+      },
+      {
+        "chance": 0.125,
+        "feature": "world_remoulded:super_birch_tree"
+      },
+      {
+        "chance": 0.075,
+        "feature": "minecraft:super_birch_bees_0002"
+      },
+      {
+        "chance": 0.075,
+        "feature": "world_remoulded:beech_checked"
+      },
+      {
+        "chance": 0.0125,
+        "feature": "minecraft:fallen_birch_tree"
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "canopy": {
+    "sounds": [
+      {
+        "name": "world_remoulded:canopy",
+        "stream": true
+      }
+    ]
+  }
+}

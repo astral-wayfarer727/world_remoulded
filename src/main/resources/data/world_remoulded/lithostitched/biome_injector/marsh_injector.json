@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:swamp"
+  ],
+  "replacement": "world_remoulded:marsh",
+  "parameters": {
+    "erosion": {
+      "min_inclusive": 0.0,
+      "max_inclusive": 0.7
+    }
+  }
+}

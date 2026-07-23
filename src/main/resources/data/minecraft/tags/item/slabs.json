@@ -5,6 +5,14 @@
     "world_remoulded:diorite_brick_slab",
     "world_remoulded:cobbled_diorite_slab",
     "world_remoulded:granite_brick_slab",
-    "world_remoulded:cobbled_granite_slab"
+    "world_remoulded:cobbled_granite_slab",
+    "world_remoulded:cobbled_tuff_slab",
+    "world_remoulded:mossy_cobbled_granite_slab",
+    "world_remoulded:mossy_cobbled_diorite_slab",
+    "world_remoulded:mossy_cobbled_andesite_slab",
+    "world_remoulded:mossy_cobbled_tuff_slab",
+    "world_remoulded:mossy_granite_brick_slab",
+    "world_remoulded:mossy_diorite_brick_slab",
+    "world_remoulded:mossy_andesite_brick_slab"
   ]
 }

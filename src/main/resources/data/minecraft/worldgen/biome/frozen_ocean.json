@@ -7,6 +7,8 @@
   ],
   "downfall": 0.5,
   "effects": {
+    "grass_color": "#80B497",
+    "foliage_color": "#60A17B",
     "water_color": "#3938c9"
   },
   "features": [
@@ -17,10 +19,7 @@
     [
       "minecraft:amethyst_geode"
     ],
-    [
-      "minecraft:monster_room",
-      "minecraft:monster_room_deep"
-    ],
+    [],
     [],
     [],
     [
@@ -28,7 +27,6 @@
       "minecraft:ore_gravel",
       "minecraft:ore_diorite_upper",
       "minecraft:ore_diorite_lower",
-      "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -54,7 +52,7 @@
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:trees_water",
+      "minecraft:trees_snowy",
       "minecraft:flower_default",
       "minecraft:patch_grass_badlands",
       "minecraft:brown_mushroom_normal",
@@ -133,12 +131,6 @@
       },
       {
         "type": "minecraft:witch",
-        "maxCount": 1,
-        "minCount": 1,
-        "weight": 5
-      },
-      {
-        "type": "minecraft:drowned",
         "maxCount": 1,
         "minCount": 1,
         "weight": 5

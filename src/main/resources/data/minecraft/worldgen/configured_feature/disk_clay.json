@@ -20,7 +20,7 @@
       "type": "minecraft:matching_blocks",
       "blocks": [
         "minecraft:dirt",
-        "minecraft:clay"
+        "minecraft:grass_block"
       ]
     }
   }

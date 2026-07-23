@@ -1,11 +1,12 @@
 {
+  "replace": false,
   "values": [
-    "world_remoulded:red_rose",
-    "world_remoulded:orange_rose",
-    "world_remoulded:lime_rose",
-    "world_remoulded:light_blue_rose",
-    "world_remoulded:purple_rose",
-    "world_remoulded:pink_rose",
-    "world_remoulded:white_rose"
+    "world_remoulded:potted_red_rose",
+    "world_remoulded:potted_orange_rose",
+    "world_remoulded:potted_lime_rose",
+    "world_remoulded:potted_light_blue_rose",
+    "world_remoulded:potted_purple_rose",
+    "world_remoulded:potted_pink_rose",
+    "world_remoulded:potted_white_rose"
   ]
 }

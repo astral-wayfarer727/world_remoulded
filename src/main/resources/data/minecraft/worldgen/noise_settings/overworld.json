@@ -21,8 +21,8 @@
     "barrier": {
       "type": "minecraft:noise",
       "noise": "minecraft:aquifer_barrier",
-      "xz_scale": 100,
-      "y_scale": 100
+      "xz_scale": 1.0,
+      "y_scale": 1.0
     },
     "continents": "minecraft:overworld/continents",
     "depth": "minecraft:overworld/depth",
@@ -169,14 +169,14 @@
     "fluid_level_floodedness": {
       "type": "minecraft:noise",
       "noise": "minecraft:aquifer_fluid_level_floodedness",
-      "xz_scale": 1.0,
-      "y_scale": 0.67
+      "xz_scale": 0.001,
+      "y_scale": 0.001
     },
     "fluid_level_spread": {
       "type": "minecraft:noise",
       "noise": "minecraft:aquifer_fluid_level_spread",
-      "xz_scale": 1.0,
-      "y_scale": 0.7142857142857143
+      "xz_scale": 128.0,
+      "y_scale": 128.0
     },
     "lava": {
       "type": "minecraft:noise",
@@ -817,7 +817,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:red_sandstone"
+                                    "Name": "minecraft:smooth_red_sandstone"
                                   }
                                 }
                               },
@@ -1246,7 +1246,7 @@
                                 "then_run": {
                                   "type": "minecraft:block",
                                   "result_state": {
-                                    "Name": "minecraft:snow_block"
+                                    "Name": "minecraft:grass_block"
                                   }
                                 }
                               }
@@ -1396,7 +1396,7 @@
                                     "then_run": {
                                       "type": "minecraft:block",
                                       "result_state": {
-                                        "Name": "minecraft:sandstone"
+                                        "Name": "minecraft:smooth_sandstone"
                                       }
                                     }
                                   },
@@ -1432,7 +1432,7 @@
                                     "then_run": {
                                       "type": "minecraft:block",
                                       "result_state": {
-                                        "Name": "minecraft:sandstone"
+                                        "Name": "minecraft:smooth_sandstone"
                                       }
                                     }
                                   },
@@ -1985,50 +1985,6 @@
                           }
                         },
                         {
-                          "type": "minecraft:condition",
-                          "if_true": {
-                            "type": "minecraft:biome",
-                            "biome_is": [
-                              "minecraft:grove"
-                            ]
-                          },
-                          "then_run": {
-                            "type": "minecraft:sequence",
-                            "sequence": [
-                              {
-                                "type": "minecraft:condition",
-                                "if_true": {
-                                  "type": "minecraft:noise_threshold",
-                                  "max_threshold": 0.58,
-                                  "min_threshold": 0.45,
-                                  "noise": "minecraft:powder_snow"
-                                },
-                                "then_run": {
-                                  "type": "minecraft:condition",
-                                  "if_true": {
-                                    "type": "minecraft:water",
-                                    "add_stone_depth": false,
-                                    "offset": 0,
-                                    "surface_depth_multiplier": 0
-                                  },
-                                  "then_run": {
-                                    "type": "minecraft:block",
-                                    "result_state": {
-                                      "Name": "minecraft:powder_snow"
-                                    }
-                                  }
-                                }
-                              },
-                              {
-                                "type": "minecraft:block",
-                                "result_state": {
-                                  "Name": "minecraft:dirt"
-                                }
-                              }
-                            ]
-                          }
-                        },
-                        {
                           "type": "minecraft:sequence",
                           "sequence": [
                             {
@@ -2171,7 +2127,7 @@
                                     "then_run": {
                                       "type": "minecraft:block",
                                       "result_state": {
-                                        "Name": "minecraft:sandstone"
+                                        "Name": "minecraft:smooth_sandstone"
                                       }
                                     }
                                   },
@@ -2207,7 +2163,7 @@
                                     "then_run": {
                                       "type": "minecraft:block",
                                       "result_state": {
-                                        "Name": "minecraft:sandstone"
+                                        "Name": "minecraft:smooth_sandstone"
                                       }
                                     }
                                   },
@@ -2414,7 +2370,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:sandstone"
+                          "Name": "minecraft:smooth_sandstone"
                         }
                       }
                     }
@@ -2439,7 +2395,7 @@
                       "then_run": {
                         "type": "minecraft:block",
                         "result_state": {
-                          "Name": "minecraft:sandstone"
+                          "Name": "minecraft:smooth_sandstone"
                         }
                       }
                     }
@@ -2500,7 +2456,7 @@
                           "then_run": {
                             "type": "minecraft:block",
                             "result_state": {
-                              "Name": "minecraft:sandstone"
+                              "Name": "minecraft:smooth_sandstone"
                             }
                           }
                         },

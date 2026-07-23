@@ -1,0 +1,32 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "world_remoulded:gravel_hydro_vent/gravel_hydro_vent_a",
+        "processors": "world_remoulded:hydrothermal_vent_minerals",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "world_remoulded:gravel_hydro_vent/gravel_hydro_vent_b",
+        "processors": "world_remoulded:hydrothermal_vent_minerals",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "world_remoulded:gravel_hydro_vent/gravel_hydro_vent_c",
+        "processors": "world_remoulded:hydrothermal_vent_minerals",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

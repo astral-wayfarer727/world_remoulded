@@ -1,0 +1,41 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 6,
+      "element": {
+        "location": "world_remoulded:deep_dungeon/deep_dungeon_z",
+        "processors": "world_remoulded:deep_dungeon_detailing",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "location": "world_remoulded:deep_dungeon/deep_dungeon_s",
+        "processors": "world_remoulded:deep_dungeon_detailing",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "location": "world_remoulded:deep_dungeon/deep_dungeon_sp",
+        "processors": "world_remoulded:deep_dungeon_detailing",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "world_remoulded:deep_dungeon/deep_dungeon_sl",
+        "processors": "world_remoulded:deep_dungeon_detailing",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

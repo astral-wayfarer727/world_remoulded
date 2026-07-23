@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "stage=0": [
+	  { 
+	    "model": "world_remoulded:block/acacia_sprout"
+	  }
+    ],
+	"stage=1": [
+	  { 
+	    "model": "minecraft:block/acacia_sapling"
+	  }
+    ]
+  }
+}

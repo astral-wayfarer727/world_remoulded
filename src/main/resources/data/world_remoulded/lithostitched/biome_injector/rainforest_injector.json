@@ -1,0 +1,8 @@
+{
+  "type": "lithostitched:replace_fully",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:bamboo_jungle"
+  ],
+  "replacement": "world_remoulded:rainforest"
+}

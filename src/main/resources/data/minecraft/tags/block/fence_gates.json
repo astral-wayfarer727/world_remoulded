@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "world_remoulded:maple_fence_gate",
+    "world_remoulded:beech_fence_gate",
+    "world_remoulded:mushroom_fence_gate"
+  ]
+}

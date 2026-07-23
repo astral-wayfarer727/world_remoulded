@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "world_remoulded:maple_door",
+    "world_remoulded:beech_door",
+    "world_remoulded:mushroom_door"
+  ]
+}

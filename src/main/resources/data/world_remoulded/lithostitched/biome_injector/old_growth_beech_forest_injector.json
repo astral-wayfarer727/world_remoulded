@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:old_growth_birch_forest"
+  ],
+  "replacement": "world_remoulded:old_growth_beech_forest",
+  "parameters": {
+    "temperature": {
+      "min_inclusive": 0.15,
+      "max_inclusive": 1.0
+    }
+  }
+}

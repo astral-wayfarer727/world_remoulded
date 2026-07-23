@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "world_remoulded:sandy_hydro_vent",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 980163478,
+    "spacing": 12,
+    "separation": 4,
+    "type": "minecraft:random_spread"
+  }
+}

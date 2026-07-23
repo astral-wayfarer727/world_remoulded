@@ -16,7 +16,7 @@
   ],
   "downfall": 0.8,
   "effects": {
-    "water_color": "#43d5ee"
+    "water_color": "#45adf2"
   },
   "features": [
     [],
@@ -27,10 +27,7 @@
       "world_remoulded:lapis_geode",
       "world_remoulded:andesite_rock"
     ],
-    [
-      "minecraft:monster_room",
-      "minecraft:monster_room_deep"
-    ],
+    [],
     [],
     [],
     [
@@ -38,7 +35,6 @@
       "minecraft:ore_gravel",
       "minecraft:ore_andesite_upper",
       "minecraft:ore_andesite_lower",
-      "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",

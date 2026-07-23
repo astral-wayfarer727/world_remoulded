@@ -1,0 +1,19 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:plains",
+    "minecraft:snowy_plains"
+  ],
+  "replacement": "world_remoulded:tundra",
+  "parameters": {
+    "temperature": {
+      "min_inclusive": -0.460,
+      "max_inclusive": -0.435
+    },
+    "humidity": {
+      "min_inclusive": -0.4,
+      "max_inclusive": -0.1
+    }
+  }
+}

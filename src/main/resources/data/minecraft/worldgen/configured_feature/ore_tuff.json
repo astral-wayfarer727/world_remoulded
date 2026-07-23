@@ -1,18 +1,12 @@
 {
-  "type": "minecraft:ore",
+  "type": "minecraft:netherrack_replace_blobs",
   "config": {
-    "discard_chance_on_air_exposure": 0.5,
-    "size": 32,
-    "targets": [
-      {
-        "state": {
-          "Name": "minecraft:tuff"
-        },
-        "target": {
-          "predicate_type": "minecraft:tag_match",
-          "tag": "minecraft:base_stone_overworld"
-        }
-      }
-    ]
+    "radius": 12,
+    "state": {
+      "Name": "minecraft:tuff"
+    },
+    "target": {
+      "Name": "minecraft:stone"
+    }
   }
 }

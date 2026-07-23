@@ -17,14 +17,17 @@
         "sound": "minecraft:music.under_water"
       }
     },
-    "minecraft:visual/sky_color": "#6AB1EE",
-    "minecraft:visual/water_fog_color": "#041633"
+    "minecraft:visual/sky_color": "#3DDAC0",
+    "minecraft:visual/water_fog_color": "#041633",
+    "minecraft:visual/fog_color": "#A2F2DA"
   },
   "carvers": [
     "minecraft:cave_extra_underground"
   ],
   "downfall": 0.5,
   "effects": {
+    "foliage_color": "#30BB0B",
+    "grass_color": "#59C93C",
     "water_color": "#45adf2"
   },
   "features": [
@@ -35,10 +38,7 @@
     [
       "minecraft:amethyst_geode"
     ],
-    [
-      "minecraft:monster_room",
-      "minecraft:monster_room_deep"
-    ],
+    [],
     [],
     [],
     [
@@ -46,7 +46,6 @@
       "minecraft:ore_gravel",
       "minecraft:ore_andesite_upper",
       "minecraft:ore_andesite_lower",
-      "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -73,7 +72,7 @@
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:trees_water",
+      "world_remoulded:trees_rainforest",
       "minecraft:flower_default",
       "minecraft:patch_grass_badlands",
       "minecraft:brown_mushroom_normal",
@@ -148,12 +147,6 @@
       },
       {
         "type": "minecraft:witch",
-        "maxCount": 1,
-        "minCount": 1,
-        "weight": 5
-      },
-      {
-        "type": "minecraft:drowned",
         "maxCount": 1,
         "minCount": 1,
         "weight": 5

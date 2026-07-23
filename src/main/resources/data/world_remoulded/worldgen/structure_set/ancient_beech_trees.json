@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "world_remoulded:ancient_beech_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 865798135,
+    "spacing": 40,
+    "separation": 4,
+    "type": "minecraft:random_spread"
+  }
+}

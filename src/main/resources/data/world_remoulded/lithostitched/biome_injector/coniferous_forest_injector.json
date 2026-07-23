@@ -1,0 +1,18 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:forest"
+  ],
+  "replacement": "world_remoulded:coniferous_forest",
+  "parameters": {
+    "humidity": {
+      "min_inclusive": 0.0,
+      "max_inclusive": 0.11
+    },
+    "temperature": {
+      "min_inclusive": -0.455,
+      "max_inclusive": -0.15
+    }
+  }
+}

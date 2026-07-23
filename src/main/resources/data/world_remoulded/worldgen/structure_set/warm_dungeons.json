@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "world_remoulded:warm_dungeon",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 129836513,
+    "spacing": 10,
+    "separation": 1,
+    "type": "minecraft:random_spread"
+  }
+}

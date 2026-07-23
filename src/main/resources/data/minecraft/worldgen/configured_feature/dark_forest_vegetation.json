@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "minecraft:dark_oak_leaf_litter",
+    "features": [
+      {
+        "chance": 0.3,
+        "feature": "world_remoulded:small_dark_oak_checked"
+      },
+      {
+        "chance": 0.1,
+        "feature": "minecraft:oak_leaf_litter"
+      },
+      {
+        "chance": 0.2,
+        "feature": "world_remoulded:dark_oak_bush"
+      }
+    ]
+  }
+}

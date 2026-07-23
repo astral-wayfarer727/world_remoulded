@@ -32,10 +32,7 @@
     [
       "minecraft:amethyst_geode"
     ],
-    [
-      "minecraft:monster_room",
-      "minecraft:monster_room_deep"
-    ],
+    [],
     [],
     [],
     [
@@ -43,7 +40,6 @@
       "minecraft:ore_gravel",
       "minecraft:ore_granite_upper",
       "minecraft:ore_granite_lower",
-      "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -66,12 +62,16 @@
       "minecraft:disk_clay",
       "minecraft:disk_gravel"
     ],
-    [],
+    [
+      "world_remoulded:red_arid_caves_ceiling_placed",
+      "world_remoulded:red_arid_caves_floor_placed"
+    ],
     [
       "minecraft:spring_lava"
     ],
     [
       "minecraft:glow_lichen",
+      "world_remoulded:trees_desert",
       "minecraft:patch_grass_badlands",
       "minecraft:patch_dry_grass_badlands",
       "minecraft:patch_dead_bush_badlands",

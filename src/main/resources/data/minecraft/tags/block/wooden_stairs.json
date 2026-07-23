@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "world_remoulded:maple_stairs",
+    "world_remoulded:beech_stairs",
+    "world_remoulded:mushroom_stairs",
+    "world_remoulded:mushroom_mosaic_stairs"
+  ]
+}

@@ -3,6 +3,10 @@
     "minecraft:audio/background_music": {},
     "minecraft:audio/music_volume": 0.0,
     "minecraft:visual/fog_color": "#817770",
+    "minecraft:visual/fog_end_distance": {
+      "argument": 0.0875,
+      "modifier": "multiply"
+    },
     "minecraft:visual/sky_color": "#b9b9b9",
     "minecraft:visual/water_fog_color": "#556980"
   },
@@ -26,16 +30,12 @@
     [
       "minecraft:amethyst_geode"
     ],
-    [
-      "minecraft:monster_room",
-      "minecraft:monster_room_deep"
-    ],
+    [],
     [],
     [],
     [
       "minecraft:ore_dirt",
       "minecraft:ore_gravel",
-      "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -57,7 +57,10 @@
       "minecraft:disk_clay",
       "minecraft:disk_gravel"
     ],
-    [],
+    [
+      "world_remoulded:dirt_caves_ceiling_placed",
+      "world_remoulded:dirt_caves_floor_placed"
+    ],
     [
       "minecraft:spring_water"
     ],

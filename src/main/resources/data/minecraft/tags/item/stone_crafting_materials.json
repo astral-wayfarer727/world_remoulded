@@ -2,6 +2,7 @@
   "values": [
     "world_remoulded:cobbled_andesite",
     "world_remoulded:cobbled_diorite",
-    "world_remoulded:cobbled_granite"
+    "world_remoulded:cobbled_granite",
+    "world_remoulded:cobbled_tuff"
   ]
 }

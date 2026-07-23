@@ -1,0 +1,12 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": "minecraft:deep_dark",
+  "replacement": "world_remoulded:deep_dark_perimeter",
+  "parameters": {
+    "depth": {
+      "min_inclusive": 0.0,
+      "max_inclusive": 1.4
+    }
+  }
+}

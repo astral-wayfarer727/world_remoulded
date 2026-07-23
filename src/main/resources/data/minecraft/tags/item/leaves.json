@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "world_remoulded:maple_leaves",
+    "world_remoulded:dark_maple_leaves",
+    "world_remoulded:beech_leaves",
+    "world_remoulded:flowering_oak_leaves"
+  ]
+}

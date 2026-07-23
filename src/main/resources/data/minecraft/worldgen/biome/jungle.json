@@ -18,7 +18,7 @@
   ],
   "downfall": 0.9,
   "effects": {
-    "water_color": "#43d5ee"
+    "water_color": "#45adf2"
   },
   "features": [
     [],
@@ -28,10 +28,7 @@
     [
       "world_remoulded:lapis_geode"
     ],
-    [
-      "minecraft:monster_room",
-      "minecraft:monster_room_deep"
-    ],
+    [],
     [],
     [],
     [
@@ -39,7 +36,6 @@
       "minecraft:ore_gravel",
       "minecraft:ore_andesite_upper",
       "minecraft:ore_andesite_lower",
-      "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -61,13 +57,16 @@
       "minecraft:disk_clay",
       "minecraft:disk_gravel"
     ],
-    [],
+    [
+      "world_remoulded:dirt_caves_ceiling_placed",
+      "world_remoulded:dirt_caves_floor_placed"
+    ],
     [
       "minecraft:spring_water"
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:bamboo_light",
+      "minecraft:bamboo",
       "minecraft:trees_jungle",
       "minecraft:flower_warm",
       "minecraft:patch_grass_jungle",
@@ -137,7 +136,7 @@
         "type": "minecraft:panda",
         "maxCount": 2,
         "minCount": 1,
-        "weight": 1
+        "weight": 20
       }
     ],
     "misc": [],

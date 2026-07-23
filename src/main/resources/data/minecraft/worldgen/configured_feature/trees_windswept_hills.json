@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "world_remoulded:columnar_oak_checked",
+    "features": [
+      {
+        "chance": 0.008325,
+        "feature": "minecraft:fallen_spruce_tree"
+      },
+      {
+        "chance": 0.2,
+        "feature": "minecraft:birch_checked"
+      },
+      {
+        "chance": 0.4,
+        "feature": "world_remoulded:fir_spruce_checked"
+      },
+      {
+        "chance": 0.1,
+        "feature": "world_remoulded:small_spruce_checked"
+      },
+      {
+        "chance": 0.0125,
+        "feature": "minecraft:fallen_oak_tree"
+      }
+    ]
+  }
+}

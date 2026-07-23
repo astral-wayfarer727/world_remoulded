@@ -1,0 +1,13 @@
+{
+  "asset_id": "world_remoulded:mountain_range",
+  "author": {
+    "color": "gray",
+    "translate": "painting.world_remoulded.mountain_range.author"
+  },
+  "title": {
+    "color": "yellow",
+    "translate": "painting.world_remoulded.mountain_range.title"
+  },
+  "height": 3,
+  "width": 4
+}

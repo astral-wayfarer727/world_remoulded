@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "world_remoulded:item/mangrove_tree_seed"
+    }
+}

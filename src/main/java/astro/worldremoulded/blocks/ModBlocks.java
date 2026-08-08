@@ -358,6 +358,8 @@ public class ModBlocks {
     public static Block TALL_MYCELIUM_ROOTS = register("tall_mycelium_roots",
             TallMyceliumRootBlock::new, AbstractBlock.Settings.create().mapColor(MapColor.PURPLE).replaceable().noCollision().breakInstantly()
                     .sounds(BlockSoundGroup.GRASS).offset(AbstractBlock.OffsetType.XYZ).burnable().pistonBehavior(PistonBehavior.DESTROY));
+    public static Block LILY_PAD_CLUSTER = register("lily_pad_cluster",
+            LilyPadClusterBlock::new, AbstractBlock.Settings.create().mapColor(MapColor.DARK_GREEN).breakInstantly().sounds(BlockSoundGroup.LILY_PAD).nonOpaque().noCollision().pistonBehavior(PistonBehavior.DESTROY));
 
 
     //Nostalgic Rare Roses
@@ -534,6 +536,7 @@ public class ModBlocks {
             entries.addAfter(ModBlocks.MAPLE_SAPLING, ModBlocks.BEECH_SAPLING);
 
             entries.addAfter(Blocks.OAK_LEAVES, ModBlocks.FLOWERING_OAK_LEAVES);
+            entries.addAfter(Blocks.LILY_PAD, ModBlocks.LILY_PAD_CLUSTER);
         });
     }
 }

@@ -3,7 +3,7 @@
 	"id": "world_remoulded",
 	"version": "${version}",
 	"name": "World Remoulded",
-	"description": "Bringing back whimsical World Gen, along with other changes intended to be played as a part of Minecraft Reshaped",
+	"description": "Bringing back whimsical World Gen, ",
 	"authors": [
 		"Astral Wayfarer"
 	],

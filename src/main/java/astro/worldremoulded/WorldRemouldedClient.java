@@ -43,7 +43,6 @@ public class WorldRemouldedClient implements ClientModInitializer {
 
         BlockRenderLayerMap.putBlock(ModBlocks.MUSHROOM_DOOR, BlockRenderLayer.CUTOUT);
         BlockRenderLayerMap.putBlock(ModBlocks.MUSHROOM_TRAPDOOR, BlockRenderLayer.CUTOUT);
-        BlockRenderLayerMap.putBlock(ModBlocks.LILY_PAD_CLUSTER, BlockRenderLayer.CUTOUT);
 
         ColorProviderRegistry.BLOCK.register((state, view, pos, tintIndex) -> {
             if (view == null || pos == null) {
@@ -51,11 +50,5 @@ public class WorldRemouldedClient implements ClientModInitializer {
             }
             return BiomeColors.getFoliageColor(view, pos);
         }, ModBlocks.FLOWERING_OAK_LEAVES);
-        ColorProviderRegistry.BLOCK.register((state, view, pos, tintIndex) -> {
-            if (view == null || pos == null) {
-                return 0x208030;
-            }
-            return BiomeColors.getFoliageColor(view, pos);
-        }, ModBlocks.LILY_PAD_CLUSTER);
     }
 }

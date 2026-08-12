@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "world_remoulded:cobbled_diorite",
+    "minecraft:moss_block"
+  ],
+  "result": {
+    "count": 1,
+    "id": "world_remoulded:mossy_cobbled_diorite"
+  }
+}

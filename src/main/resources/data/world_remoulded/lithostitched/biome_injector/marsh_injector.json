@@ -8,7 +8,7 @@
   "parameters": {
     "erosion": {
       "min_inclusive": 0.0,
-      "max_inclusive": 0.7
+      "max_inclusive": 0.65
     }
   }
 }

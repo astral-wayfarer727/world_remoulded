@@ -22,7 +22,8 @@
     "minecraft:visual/fog_color": "#A2F2DA"
   },
   "carvers": [
-    "minecraft:cave_extra_underground"
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
   ],
   "downfall": 0.5,
   "effects": {

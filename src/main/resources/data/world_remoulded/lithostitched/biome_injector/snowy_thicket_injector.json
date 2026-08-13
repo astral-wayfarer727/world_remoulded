@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:snowy_plains"
+  ],
+  "replacement": "world_remoulded:snowy_thicket",
+  "parameters": {
+    "weirdness": {
+      "min_inclusive": -0.2,
+      "max_inclusive": 0.2
+    }
+  }
+}

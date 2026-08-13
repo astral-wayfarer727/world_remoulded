@@ -241,7 +241,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:tundra": {
+    "world_remoulded:thicket": {
       "conditions": {
         "player": [
           {
@@ -249,7 +249,55 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:tundra"
+                "biomes": "world_remoulded:thicket"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "world_remoulded:rocky_hills": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "world_remoulded:rocky_hills"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "world_remoulded:snowy_hills": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "world_remoulded:snowy_hills"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "world_remoulded:snowy_thicket": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "world_remoulded:snowy_thicket"
               }
             }
           }
@@ -1322,7 +1370,16 @@
       "world_remoulded:sparse_dark_forest"
     ],
     [
-      "world_remoulded:tundra"
+      "world_remoulded:thicket"
+    ],
+    [
+      "world_remoulded:rocky_hills"
+    ],
+    [
+      "world_remoulded:snowy_hills"
+    ],
+    [
+      "world_remoulded:snowy_thicket"
     ],
     [
       "world_remoulded:warm_river"

@@ -12,7 +12,6 @@
     "minecraft:visual/sky_color": "#C39F7B"
   },
   "carvers": [
-    "minecraft:cave",
     "minecraft:cave_extra_underground",
     "minecraft:canyon"
   ],

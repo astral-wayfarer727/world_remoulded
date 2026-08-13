@@ -22,7 +22,8 @@
     "minecraft:visual/water_fog_color": "#041f33"
   },
   "carvers": [
-    "minecraft:cave_extra_underground"
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
   ],
   "downfall": 0.5,
   "effects": {

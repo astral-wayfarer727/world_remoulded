@@ -20,7 +20,10 @@
     "minecraft:visual/sky_color": "#6AB1EE",
     "minecraft:visual/water_fog_color": "#041633"
   },
-  "carvers": [],
+  "carvers": [
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
   "downfall": 0.66,
   "effects": {
     "water_color": "#45adf2"

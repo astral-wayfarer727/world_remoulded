@@ -6,13 +6,9 @@
   ],
   "replacement": "world_remoulded:coniferous_forest",
   "parameters": {
-    "humidity": {
-      "min_inclusive": 0.0,
-      "max_inclusive": 0.11
-    },
     "temperature": {
-      "min_inclusive": -0.455,
-      "max_inclusive": -0.15
+      "min_inclusive": -2.0,
+      "max_inclusive": -0.2
     }
   }
 }

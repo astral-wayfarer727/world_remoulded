@@ -7,12 +7,12 @@
   "replacement": "world_remoulded:old_growth_forest",
   "parameters": {
     "humidity": {
-      "min_inclusive": -0.075,
-      "max_inclusive": -0.03
+      "min_inclusive": 0.05,
+      "max_inclusive": 1.0
     },
     "weirdness": {
-      "min_inclusive": 0.0,
-      "max_inclusive": 2.0
+      "min_inclusive": -2.0,
+      "max_inclusive": 0.0
     }
   }
 }

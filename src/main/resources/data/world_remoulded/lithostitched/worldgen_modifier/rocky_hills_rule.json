@@ -25,7 +25,8 @@
             "if_true": {
               "type": "minecraft:biome",
               "biome_is": [
-                "world_remoulded:rocky_hills"
+                "world_remoulded:rocky_hills",
+                "world_remoulded:snowy_hills"
               ]
             },
             "then_run": {

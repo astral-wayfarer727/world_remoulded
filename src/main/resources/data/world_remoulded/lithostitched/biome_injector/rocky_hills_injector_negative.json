@@ -9,7 +9,7 @@
   "parameters": {
     "weirdness": {
       "min_inclusive": -2.0,
-      "max_inclusive": -0.45
+      "max_inclusive": -0.5
     }
   }
 }

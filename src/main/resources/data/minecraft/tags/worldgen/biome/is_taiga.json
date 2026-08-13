@@ -1,8 +1,9 @@
 {
   "replace": false,
   "values": [
-    "world_remoulded:tundra",
     "world_remoulded:snowy_old_growth_pine_taiga",
-    "world_remoulded:snowy_old_growth_spruce_taiga"
+    "world_remoulded:snowy_old_growth_spruce_taiga",
+    "world_remoulded:snowy_hills",
+    "world_remoulded:snowy_thicket"
   ]
 }

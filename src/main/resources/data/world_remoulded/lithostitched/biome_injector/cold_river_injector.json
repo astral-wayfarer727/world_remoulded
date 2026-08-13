@@ -8,7 +8,7 @@
   "parameters": {
     "temperature": {
       "min_inclusive": -2.0,
-      "max_inclusive": -0.175
+      "max_inclusive": -0.2
     }
   }
 }

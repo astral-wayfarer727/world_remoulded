@@ -7,7 +7,7 @@
   "replacement": "world_remoulded:sparse_dark_forest",
   "parameters": {
     "humidity": {
-      "min_inclusive": 0.29,
+      "min_inclusive": 0.0,
       "max_inclusive": 0.35
     }
   }

@@ -20,7 +20,8 @@
     "minecraft:visual/sky_color": "#6A9BFF"
   },
   "carvers": [
-    "minecraft:cave_extra_underground"
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
   ],
   "downfall": 0.5,
   "effects": {

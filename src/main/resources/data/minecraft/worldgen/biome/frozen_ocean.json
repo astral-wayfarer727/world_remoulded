@@ -18,7 +18,8 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "world_remoulded:diorite_rock"
     ],
     [],
     [],
@@ -58,9 +59,10 @@
       "minecraft:patch_grass_badlands",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
-      "minecraft:patch_pumpkin",
       "minecraft:patch_sugar_cane",
-      "minecraft:patch_firefly_bush_near_water"
+      "minecraft:patch_firefly_bush_near_water",
+      "world_remoulded:seagrass_sparse",
+      "world_remoulded:kelp_sparse"
     ],
     [
       "minecraft:freeze_top_layer"

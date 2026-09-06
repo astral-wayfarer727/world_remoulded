@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:fossil",
+  "config": {
+    "fossil_processors": "world_remoulded:ocean_arch_placer",
+    "fossil_structures": [
+      "world_remoulded:arch/small_arch_0",
+      "world_remoulded:arch/small_arch_22",
+      "world_remoulded:arch/small_arch_45",
+      "world_remoulded:arch/medium_arch_0",
+      "world_remoulded:arch/medium_arch_22",
+      "world_remoulded:arch/medium_arch_45",
+      "world_remoulded:arch/large_arch_0",
+      "world_remoulded:arch/large_arch_22",
+      "world_remoulded:arch/large_arch_45",
+      "world_remoulded:arch/mega_arch_0",
+      "world_remoulded:arch/mega_arch_22",
+      "world_remoulded:arch/mega_arch_45"
+    ],
+    "max_empty_corners_allowed": 4,
+    "overlay_processors": "world_remoulded:ocean_arch_overlay",
+    "overlay_structures": [
+      "world_remoulded:arch/small_arch_0",
+      "world_remoulded:arch/small_arch_22",
+      "world_remoulded:arch/small_arch_45",
+      "world_remoulded:arch/medium_arch_0",
+      "world_remoulded:arch/medium_arch_22",
+      "world_remoulded:arch/medium_arch_45",
+      "world_remoulded:arch/large_arch_0",
+      "world_remoulded:arch/large_arch_22",
+      "world_remoulded:arch/large_arch_45",
+      "world_remoulded:arch/mega_arch_0",
+      "world_remoulded:arch/mega_arch_22",
+      "world_remoulded:arch/mega_arch_45"
+    ]
+  }
+}

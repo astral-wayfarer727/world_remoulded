@@ -11,11 +11,14 @@ import net.minecraft.item.ItemGroups;
 import net.minecraft.item.Items;
 import net.minecraft.particle.ParticleTypes;
 import net.minecraft.particle.TintedParticleEffect;
+import net.minecraft.registry.Registries;
 import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.sound.BlockSoundGroup;
 import net.minecraft.util.Identifier;
 import org.spongepowered.include.com.google.common.base.Function;
+
+import java.util.Optional;
 
 import static net.minecraft.block.Blocks.*;
 import static net.minecraft.block.Blocks.createButtonSettings;
@@ -305,7 +308,6 @@ public class ModBlocks {
                     .instrument(NoteBlockInstrument.BASS).noCollision().strength(0.5F).burnable().pistonBehavior(PistonBehavior.DESTROY));
     public static Block BEECH_BUTTON = register("beech_button", settings -> new ButtonBlock(BlockSetType.BIRCH, 30, settings), createButtonSettings());
 
-
     public static Block BEECH_LEAVES = register("beech_leaves",
             settings -> new UntintedParticleLeavesBlock(0.01F, TintedParticleEffect.create(ParticleTypes.TINTED_LEAVES, 15708717), settings),
             AbstractBlock.Settings.create().ticksRandomly().mapColor(MapColor.GOLD).strength(1.0F).sounds(BlockSoundGroup.GRASS).nonOpaque());
@@ -347,7 +349,6 @@ public class ModBlocks {
             settings -> new PressurePlateBlock(BlockSetType.BAMBOO, settings), AbstractBlock.Settings.create().mapColor(MUSHROOM_PLANKS.getDefaultMapColor()).solid()
                     .instrument(NoteBlockInstrument.BASS).noCollision().strength(0.5F).burnable().pistonBehavior(PistonBehavior.DESTROY));
     public static Block MUSHROOM_BUTTON = register("mushroom_button", settings -> new ButtonBlock(BlockSetType.BAMBOO, 30, settings), createButtonSettings());
-
 
     //Misc
     public static Block FLOWERING_OAK_LEAVES = register("flowering_oak_leaves",

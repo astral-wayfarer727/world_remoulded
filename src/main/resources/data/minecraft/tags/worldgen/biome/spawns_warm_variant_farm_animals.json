@@ -2,6 +2,8 @@
   "replace": false,
   "values": [
     "world_remoulded:warm_river",
-    "world_remoulded:lukewarm_river"
+    "world_remoulded:lukewarm_river",
+    "world_remoulded:adansonia_savanna",
+    "world_remoulded:adansonia_savanna_plateau"
   ]
 }

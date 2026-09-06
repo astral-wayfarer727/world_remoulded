@@ -30,7 +30,9 @@
       "minecraft:forest_rock"
     ],
     [],
-    [],
+    [
+      "world_remoulded:coarse_dirt_patch"
+    ],
     [],
     [
       "minecraft:ore_dirt",

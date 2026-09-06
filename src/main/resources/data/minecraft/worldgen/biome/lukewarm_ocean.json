@@ -37,10 +37,13 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "world_remoulded:andesite_rock"
     ],
     [],
-    [],
+    [
+      "world_remoulded:ocean_arch_placed"
+    ],
     [],
     [
       "minecraft:ore_dirt",
@@ -73,17 +76,16 @@
     ],
     [
       "minecraft:glow_lichen",
-      "world_remoulded:trees_rainforest",
+      "world_remoulded:trees_hot_river",
       "minecraft:flower_default",
       "minecraft:patch_grass_badlands",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
-      "minecraft:patch_pumpkin",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_firefly_bush_near_water",
       "world_remoulded:lukewarm_ocean_vegetation",
-      "minecraft:seagrass_warm",
-      "minecraft:kelp_warm"
+      "world_remoulded:seagrass_dense",
+      "world_remoulded:tall_seagrass_moderate"
     ],
     [
       "minecraft:freeze_top_layer"

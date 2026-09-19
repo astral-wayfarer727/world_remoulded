@@ -136,6 +136,12 @@ public class WorldRemouldedModelProvider extends FabricModelProvider {
         blockStateModelGenerator.registerOrientableTrapdoor(ModBlocks.BEECH_TRAPDOOR);
 
 
+        //Wood Extra
+        blockStateModelGenerator.registerSingleton(ModBlocks.COLUMNAR_OAK_LEAVES, TexturedModel.LEAVES);
+        blockStateModelGenerator.registerTintedBlockAndItem(ModBlocks.OPEN_BIRCH_LEAVES, TexturedModel.LEAVES, -12012264);
+        blockStateModelGenerator.registerSingleton(ModBlocks.COPPER_BEECH_LEAVES, TexturedModel.LEAVES);
+
+
         //Mushroom Woodset
         BlockStateModelGenerator.BlockTexturePool mushroomPlankPool = blockStateModelGenerator.registerCubeAllModelTexturePool(ModBlocks.MUSHROOM_PLANKS);
         mushroomPlankPool.stairs(ModBlocks.MUSHROOM_STAIRS);

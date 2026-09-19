@@ -1,0 +1,57 @@
+{
+  "type": "minecraft:disk",
+  "config": {
+    "half_height": 1,
+    "radius": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 4,
+      "min_inclusive": 3
+    },
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:grass_block"
+        }
+      },
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:snow_block",
+              "minecraft:packed_ice"
+            ]
+          },
+          "then": {
+            "type": "minecraft:weighted_state_provider",
+            "entries": [
+              {
+                "weight": 2,
+                "data": {
+                  "Name": "minecraft:snow_block",
+                  "Properties": {
+                    "snowy": "false"
+                  }
+                }
+              },
+              {
+                "weight": 6,
+                "data": {
+                  "Name": "minecraft:grass_block"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "target": {
+      "type": "minecraft:matching_blocks",
+      "blocks": [
+        "minecraft:snow_block",
+        "minecraft:packed_ice"
+      ]
+    }
+  }
+}

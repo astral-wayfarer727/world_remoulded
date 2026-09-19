@@ -13,7 +13,7 @@
       },
       {
         "chance": 0.2,
-        "feature": "world_remoulded:super_beech_checked"
+        "feature": "world_remoulded:super_copper_beech_checked"
       },
       {
         "chance": 0.075,
@@ -21,7 +21,7 @@
       },
       {
         "chance": 0.075,
-        "feature": "world_remoulded:beech_checked"
+        "feature": "world_remoulded:copper_beech_checked"
       },
       {
         "chance": 0.0125,

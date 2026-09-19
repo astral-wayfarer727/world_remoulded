@@ -9,6 +9,10 @@
       },
       {
         "chance": 0.2,
+        "feature": "world_remoulded:round_birch_checked"
+      },
+      {
+        "chance": 0.075,
         "feature": "world_remoulded:open_birch_checked"
       },
       {

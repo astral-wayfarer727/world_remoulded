@@ -9,11 +9,11 @@
       },
       {
         "chance": 0.25,
-        "feature": "world_remoulded:small_birch_checked"
+        "feature": "world_remoulded:small_round_birch_checked"
       },
       {
         "chance": 0.1,
-        "feature": "minecraft:birch_bees_0002_leaf_litter"
+        "feature": "world_remoulded:round_birch_checked"
       }
     ]
   }

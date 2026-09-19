@@ -82,6 +82,14 @@ public class WRLootTablesProvider extends FabricBlockLootTableProvider {
         addDrop(ModBlocks.SHORT_MYCELIUM_ROOTS, dropsWithShears(ModBlocks.SHORT_MYCELIUM_ROOTS));
         addDrop(ModBlocks.TALL_MYCELIUM_ROOTS, dropsWithShears(ModBlocks.TALL_MYCELIUM_ROOTS));
 
+        //Wood Extra
+        addDrop(ModBlocks.COPPER_BEECH_SAPLING);
+        addDrop(ModBlocks.POTTED_COPPER_BEECH_SAPLING, pottedPlantDrops(ModBlocks.COPPER_BEECH_SAPLING));
+        addDrop(ModBlocks.OPEN_BIRCH_SAPLING);
+        addDrop(ModBlocks.POTTED_OPEN_BIRCH_SAPLING, pottedPlantDrops(ModBlocks.OPEN_BIRCH_SAPLING));
+        addDrop(ModBlocks.COLUMNAR_OAK_SAPLING);
+        addDrop(ModBlocks.POTTED_COLUMNAR_OAK_SAPLING, pottedPlantDrops(ModBlocks.COLUMNAR_OAK_SAPLING));
+
         //Stone Related
         addDrop(ModBlocks.MOSSY_COBBLED_ANDESITE);
         addDrop(ModBlocks.MOSSY_COBBLED_ANDESITE_STAIRS);

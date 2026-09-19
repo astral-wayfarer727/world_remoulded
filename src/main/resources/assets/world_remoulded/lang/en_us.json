@@ -138,6 +138,12 @@
   "block.world_remoulded.mushroom_pressure_plate": "Mushroom Pressure Plate",
   "block.world_remoulded.mushroom_button": "Mushroom Button",
 
+  "block.world_remoulded.copper_beech_leaves": "Copper Beech Leaves",
+  "block.world_remoulded.copper_beech_sapling": "Copper Beech Tree Seed",
+  "block.world_remoulded.open_birch_leaves": "Birch Leaves",
+  "block.world_remoulded.open_birch_sapling": "Birch Tree Seed",
+  "block.world_remoulded.columnar_oak_leaves": "Boreal Oak Leaves",
+  "block.world_remoulded.columnar_oak_sapling": "Boreal Oak Tree Seed",
   "block.world_remoulded.flowering_oak_leaves": "Flowering Oak Leaves",
   "block.world_remoulded.short_mycelium_roots": "Short Mycelium Roots",
   "block.world_remoulded.tall_mycelium_roots": "Tall Mycelium Roots",

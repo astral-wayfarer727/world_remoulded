@@ -1,38 +1,51 @@
 {
-  "type": "minecraft:vegetation_patch",
+  "type": "minecraft:disk",
   "config": {
-    "depth": 1,
-    "extra_bottom_block_chance": 0.0,
-    "extra_edge_column_chance": 0.3,
-    "ground_state": {
-      "type": "minecraft:weighted_state_provider",
-      "entries": [
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:simple_state_provider",
+        "state": {
+          "Name": "minecraft:mud"
+        }
+      },
+      "rules": [
         {
-          "weight": 7,
-          "data": {
-            "Name": "minecraft:mud"
-          }
-        },
-        {
-          "weight": 1,
-          "data": {
-            "Name": "minecraft:grass_block"
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:grass_block"
+          },
+          "then": {
+            "type": "minecraft:weighted_state_provider",
+            "entries": [
+              {
+                "weight": 2,
+                "data": {
+                  "Name": "minecraft:grass_block",
+                  "Properties": {
+                    "snowy": "false"
+                  }
+                }
+              },
+              {
+                "weight": 6,
+                "data": {
+                  "Name": "minecraft:mud"
+                }
+              }
+            ]
           }
         }
       ]
     },
-    "replaceable": "#minecraft:moss_replaceable",
-    "surface": "floor",
-    "vegetation_chance": 0.0,
-    "vegetation_feature": {
-      "feature": "world_remoulded:oak_bush",
-      "placement": []
-    },
-    "vertical_range": 5,
-    "xz_radius": {
+    "radius": {
       "type": "minecraft:uniform",
-      "max_inclusive": 8,
-      "min_inclusive": 4
+      "min_inclusive": 3,
+      "max_inclusive": 5
+    },
+    "half_height": 1,
+    "target": {
+      "type": "minecraft:matching_blocks",
+      "blocks": "minecraft:grass_block"
     }
   }
 }

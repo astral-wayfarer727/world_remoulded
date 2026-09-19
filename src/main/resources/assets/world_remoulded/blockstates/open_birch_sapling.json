@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "stage=0": [
+      {
+        "model": "world_remoulded:block/open_birch_sprout"
+      }
+    ],
+    "stage=1": [
+      {
+        "model": "world_remoulded:block/open_birch_sapling"
+      }
+    ]
+  }
+}

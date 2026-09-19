@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
+    "world_remoulded:adansonia_savanna",
+    "world_remoulded:adansonia_savanna_plateau",
     "world_remoulded:mushroom_shore",
     "world_remoulded:cold_river",
     "world_remoulded:lukewarm_river",

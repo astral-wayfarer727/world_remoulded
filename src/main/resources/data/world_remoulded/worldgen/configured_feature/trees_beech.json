@@ -5,15 +5,11 @@
     "features": [
       {
         "chance": 0.2,
-        "feature": "minecraft:birch_bees_0002"
+        "feature": "world_remoulded:copper_beech_checked"
       },
       {
         "chance": 0.075,
         "feature": "world_remoulded:small_beech_checked"
-      },
-      {
-        "chance": 0.0125,
-        "feature": "minecraft:fallen_birch_tree"
       }
     ]
   }

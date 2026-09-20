@@ -31,7 +31,10 @@
                   "minecraft:swamp",
                   "minecraft:mangrove_swamp",
                   "minecraft:badlands",
-                  "minecraft:desert"
+                  "minecraft:desert",
+                  "minecraft:badlands",
+                  "minecraft:eroded_badlands",
+                  "minecraft:wooded_badlands"
                 ]
               }
             },

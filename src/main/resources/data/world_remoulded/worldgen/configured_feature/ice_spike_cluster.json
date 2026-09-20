@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:vegetation_patch",
+  "config": {
+    "surface": "floor",
+    "depth": 1,
+    "vertical_range": 6,
+    "extra_bottom_block_chance": 0.0,
+    "extra_edge_column_chance": 1.0,
+    "vegetation_chance": 1.0,
+    "xz_radius": {
+      "type": "minecraft:biased_to_bottom",
+      "min_inclusive": 1,
+      "max_inclusive": 2
+    },
+    "replaceable": "#world_remoulded:ice_spike_holders",
+    "ground_state": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:packed_ice"
+      }
+    },
+    "vegetation_feature": {
+      "feature": "world_remoulded:ice_spike_columns",
+      "placement": []
+    }
+  }
+}

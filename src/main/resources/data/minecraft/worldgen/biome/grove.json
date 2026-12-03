@@ -24,8 +24,8 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "world_remoulded:emerald_geode",
-      "world_remoulded:diorite_rock"
+      "tree_and_geo:emerald_geode",
+      "tree_and_geo:diorite_rock"
     ],
     [],
     [],
@@ -57,8 +57,8 @@
     ],
     [
       "minecraft:ore_infested",
-      "world_remoulded:frozen_caves_floor_placed",
-      "world_remoulded:frozen_caves_ceiling_placed"
+      "tree_and_geo:frozen_caves_floor_placed",
+      "tree_and_geo:frozen_caves_ceiling_placed"
     ],
     [
       "minecraft:spring_water"
@@ -66,6 +66,10 @@
     [
       "minecraft:glow_lichen",
       "minecraft:trees_grove",
+      "minecraft:flower_default",
+      "minecraft:patch_grass_badlands",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
       "minecraft:patch_pumpkin"
     ],
     [

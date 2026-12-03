@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": "tree_and_geo:diorite_bricks"
+  },
+  "result": {
+    "id": "tree_and_geo:diorite_brick_wall",
+    "count": 6
+  }
+}

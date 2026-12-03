@@ -36,13 +36,13 @@
     },
     "foliage_placer": {
       "type": "minecraft:cherry_foliage_placer",
-      "corner_hole_chance": 0.25,
-      "hanging_leaves_chance": 0.3333,
-      "hanging_leaves_extension_chance": 0.1666,
+      "corner_hole_chance": 0.5,
+      "hanging_leaves_chance": 0.75,
+      "hanging_leaves_extension_chance": 0.5,
       "height": 4,
-      "offset": 2,
+      "offset": 1,
       "radius": 3,
-      "wide_bottom_layer_hole_chance": 0.25
+      "wide_bottom_layer_hole_chance": 0.5
     },
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",
@@ -64,10 +64,10 @@
       "upper_size": 2
     },
     "trunk_placer": {
-      "type": "minecraft:fancy_trunk_placer",
+      "type": "tree_and_geo:fancy_birch_trunk_placer",
       "base_height": 10,
-      "height_rand_a": 4,
-      "height_rand_b": 2
+      "height_rand_a": 2,
+      "height_rand_b": 1
     },
     "trunk_provider": {
       "type": "minecraft:simple_state_provider",

@@ -1,0 +1,62 @@
+{
+  "structures": [
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_acacia_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_beech_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_birch_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_copper_beech_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_dark_oak_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_flower_oak_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_jungle_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_mangrove_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_oak_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_pale_oak_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_pine_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_silver_birch_tree",
+      "weight": 1
+    },
+    {
+      "structure": "tree_and_geo:ancient_trees/ancient_spruce_tree",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 516797234,
+    "spacing": 56,
+    "separation": 4,
+    "type": "minecraft:random_spread"
+  }
+}

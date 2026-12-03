@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:jigsaw",
+  "start_pool": "tree_and_geo:stone_dungeon_variants",
+  "size": 1,
+  "max_distance_from_center": 1,
+  "liquid_settings": "ignore_waterlogging",
+  "biomes": [
+    "minecraft:birch_forest",
+    "minecraft:deep_dark",
+    "minecraft:dripstone_caves",
+    "minecraft:lush_caves",
+    "minecraft:flower_forest",
+    "minecraft:forest",
+    "minecraft:jagged_peaks",
+    "minecraft:meadow",
+    "minecraft:mushroom_fields",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:pale_garden",
+    "minecraft:plains",
+    "minecraft:river",
+    "minecraft:stony_shore",
+    "minecraft:sunflower_plains",
+    "minecraft:windswept_forest",
+    "minecraft:windswept_gravelly_hills",
+    "minecraft:windswept_hills",
+    "tree_and_geo:old_growth_forest",
+    "tree_and_geo:maple_grove",
+    "tree_and_geo:mushroom_shore"
+  ],
+  "step": "underground_structures",
+  "start_height": {
+    "type": "minecraft:biased_to_bottom",
+    "max_inclusive": {
+      "absolute": 44
+    },
+    "min_inclusive": {
+      "absolute": 0
+    }
+  },
+  "use_expansion_hack": false,
+  "spawn_overrides": {}
+}

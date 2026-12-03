@@ -1,0 +1,14 @@
+{
+  "variants": {
+    "stage=0": [
+      {
+        "model": "tree_and_geo:block/pine_sprout"
+      }
+    ],
+    "stage=1": [
+      {
+        "model": "tree_and_geo:block/pine_sapling"
+      }
+    ]
+  }
+}

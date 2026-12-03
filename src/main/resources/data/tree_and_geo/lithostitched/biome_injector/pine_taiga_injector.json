@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:taiga"
+  ],
+  "replacement": "tree_and_geo:pine_taiga",
+  "parameters": {
+    "weirdness": {
+      "min_inclusive": 0.0,
+      "max_inclusive": 2.0
+    }
+  }
+}

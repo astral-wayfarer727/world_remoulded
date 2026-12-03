@@ -1,0 +1,20 @@
+{
+  "feature": "tree_and_geo:pale_oak_bush",
+  "placement": [
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "blocks": [
+          "minecraft:pale_moss_block",
+          "minecraft:dirt"
+        ],
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    }
+  ]
+}

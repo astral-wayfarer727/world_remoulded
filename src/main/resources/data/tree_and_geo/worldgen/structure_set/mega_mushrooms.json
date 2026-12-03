@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "tree_and_geo:mega_mushroom",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 298364891,
+    "spacing": 8,
+    "separation": 2,
+    "type": "minecraft:random_spread"
+  }
+}

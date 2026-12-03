@@ -35,7 +35,7 @@
                   "condition": "minecraft:survives_explosion"
                 }
               ],
-              "name": "world_remoulded:cobbled_andesite"
+              "name": "tree_and_geo:cobbled_andesite"
             }
           ]
         }

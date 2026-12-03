@@ -1,0 +1,27 @@
+{
+  "feature": "minecraft:pale_forest_flowers",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 5
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "offset": [
+          0,
+          -1,
+          0
+        ],
+        "blocks": "minecraft:pale_moss_block"
+      }
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

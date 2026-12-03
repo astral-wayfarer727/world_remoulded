@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "experience": 0,
-  "cookingtime": 200,
-  "ingredient": "world_remoulded:cobbled_andesite",
-  "result": {
-    "id": "minecraft:andesite"
-  }
-}

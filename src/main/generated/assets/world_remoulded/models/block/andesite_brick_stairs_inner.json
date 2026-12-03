@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/inner_stairs",
-  "textures": {
-    "bottom": "world_remoulded:block/andesite_bricks",
-    "side": "world_remoulded:block/andesite_bricks",
-    "top": "world_remoulded:block/andesite_bricks"
-  }
-}

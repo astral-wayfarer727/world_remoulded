@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "   ",
+    "###"
+  ],
+  "key": {
+    "#": "tree_and_geo:granite_bricks"
+  },
+  "result": {
+    "id": "tree_and_geo:granite_brick_slab",
+    "count": 6
+  }
+}

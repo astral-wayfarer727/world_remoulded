@@ -1,7 +1,9 @@
 {
   "replace": false,
   "values": [
-    "#world_remoulded:maple_logs",
-    "#world_remoulded:beech_logs"
+    "#tree_and_geo:maple_logs",
+    "#tree_and_geo:beech_logs",
+    "#tree_and_geo:pine_logs",
+    "#tree_and_geo:azalea_logs"
   ]
 }

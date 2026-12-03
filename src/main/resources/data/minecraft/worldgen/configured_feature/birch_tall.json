@@ -4,28 +4,28 @@
     "default": "minecraft:super_birch_bees_0002",
     "features": [
       {
-        "chance": 0.00625,
-        "feature": "minecraft:fallen_super_birch_tree"
-      },
-      {
-        "chance": 0.3,
-        "feature": "world_remoulded:super_birch_tree"
+        "chance": 0.2,
+        "feature": "tree_and_geo:super_birch_tree"
       },
       {
         "chance": 0.2,
-        "feature": "world_remoulded:super_copper_beech_checked"
+        "feature": "tree_and_geo:super_beech_checked"
       },
       {
-        "chance": 0.075,
+        "chance": 0.1,
         "feature": "minecraft:birch_bees_0002"
       },
       {
-        "chance": 0.075,
-        "feature": "world_remoulded:copper_beech_checked"
+        "chance": 0.1,
+        "feature": "tree_and_geo:beech_checked"
       },
       {
         "chance": 0.0125,
-        "feature": "minecraft:fallen_birch_tree"
+        "feature": "minecraft:fallen_super_birch_tree"
+      },
+      {
+        "chance": 0.00625,
+        "feature": "tree_and_geo:fallen_super_beech_tree"
       }
     ]
   }

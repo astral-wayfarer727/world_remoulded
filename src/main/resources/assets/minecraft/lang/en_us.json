@@ -9,5 +9,7 @@
   "block.minecraft.dark_oak_sapling": "Dark Oak Tree Seed",
   "block.minecraft.pale_oak_sapling": "Pale Oak Tree Seed",
   "block.minecraft.mangrove_propagule": "Mangrove Tree Seed",
-  "block.minecraft.cherry_sapling": "Cherry Tree Seed"
+  "block.minecraft.cherry_sapling": "Cherry Tree Seed",
+
+  "advancements.adventure.adventuring_time.description": "Discover every major biome in the Overworld"
 }

@@ -1,8 +1,9 @@
 {
+  "replace": false,
   "values": [
-    "world_remoulded:cobbled_andesite",
-    "world_remoulded:cobbled_diorite",
-    "world_remoulded:cobbled_granite",
-    "world_remoulded:cobbled_tuff"
+    "tree_and_geo:cobbled_andesite",
+    "tree_and_geo:cobbled_diorite",
+    "tree_and_geo:cobbled_granite",
+    "tree_and_geo:cobbled_tuff"
   ]
 }

@@ -1,6 +1,6 @@
 {
     "parent": "minecraft:item/generated",
     "textures": {
-        "layer0": "world_remoulded:item/jungle_tree_seed"
+        "layer0": "tree_and_geo:item/jungle_tree_seed"
     }
 }

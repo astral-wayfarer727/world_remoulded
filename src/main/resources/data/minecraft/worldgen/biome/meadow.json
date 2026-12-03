@@ -16,6 +16,8 @@
   ],
   "downfall": 0.8,
   "effects": {
+    "foliage_color": "#74C739",
+    "grass_color": "#7CCF53",
     "water_color": "#0e4ecf"
   },
   "features": [
@@ -24,7 +26,7 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "world_remoulded:emerald_geode"
+      "tree_and_geo:emerald_geode"
     ],
     [],
     [],
@@ -66,7 +68,7 @@
       "minecraft:patch_bush",
       "minecraft:patch_grass_meadow",
       "minecraft:flower_meadow",
-      "world_remoulded:patch_pink_rose",
+      "tree_and_geo:patch_pink_rose",
       "minecraft:trees_meadow"
     ],
     [

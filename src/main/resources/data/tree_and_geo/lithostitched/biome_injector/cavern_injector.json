@@ -1,0 +1,12 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": "#tree_and_geo:isnt_deep_dark",
+  "replacement": "tree_and_geo:caverns",
+  "parameters": {
+    "minecraft:y": {
+      "min_inclusive": -64,
+      "max_inclusive": -32
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "tree_and_geo:mossy_granite_bricks",
+  "result": {
+    "id": "tree_and_geo:mossy_granite_brick_slab",
+    "count": 2
+  }
+}

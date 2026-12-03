@@ -1,0 +1,18 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:lush_caves"
+  ],
+  "replacement": "tree_and_geo:new_pale_garden",
+  "parameters": {
+    "temperature": {
+      "min_inclusive": -0.125,
+      "max_inclusive": 0.175
+    },
+    "humidity": {
+      "min_inclusive": 0.325,
+      "max_inclusive": 1.5
+    }
+  }
+}

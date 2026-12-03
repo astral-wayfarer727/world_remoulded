@@ -5,11 +5,11 @@
     "features": [
       {
         "chance": 0.25,
-        "feature": "world_remoulded:acacia_bush"
+        "feature": "tree_and_geo:acacia_bush"
       },
       {
         "chance": 0.1,
-        "feature": "world_remoulded:savanna_oak_checked"
+        "feature": "tree_and_geo:savanna_oak_checked"
       },
       {
         "chance": 0.0125,
@@ -17,7 +17,7 @@
       },
       {
         "chance": 0.4,
-        "feature": "world_remoulded:fancy_acacia_checked"
+        "feature": "tree_and_geo:fancy_acacia_checked"
       }
     ]
   }

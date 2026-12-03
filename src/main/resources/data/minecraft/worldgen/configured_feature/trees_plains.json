@@ -1,7 +1,7 @@
 {
   "type": "minecraft:random_selector",
   "config": {
-    "default": "world_remoulded:small_oak_checked",
+    "default": "tree_and_geo:small_oak_checked",
     "features": [
       {
         "chance": 0.166,
@@ -9,11 +9,11 @@
       },
       {
         "chance": 0.25,
-        "feature": "world_remoulded:small_round_birch_checked"
+        "feature": "tree_and_geo:small_round_birch_checked"
       },
       {
         "chance": 0.1,
-        "feature": "world_remoulded:round_birch_checked"
+        "feature": "tree_and_geo:round_birch_checked"
       }
     ]
   }

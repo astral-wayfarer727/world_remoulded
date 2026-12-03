@@ -1,0 +1,13 @@
+{
+  "asset_id": "tree_and_geo:flower_forest",
+  "author": {
+    "color": "gray",
+    "translate": "painting.tree_and_geo.flower_forest.author"
+  },
+  "title": {
+    "color": "yellow",
+    "translate": "painting.tree_and_geo.flower_forest.title"
+  },
+  "height": 4,
+  "width": 3
+}

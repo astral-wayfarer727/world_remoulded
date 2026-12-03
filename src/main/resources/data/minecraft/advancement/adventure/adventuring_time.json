@@ -17,7 +17,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:rainforest": {
+    "tree_and_geo:rainforest": {
       "conditions": {
         "player": [
           {
@@ -25,7 +25,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:rainforest"
+                "biomes": "tree_and_geo:rainforest"
               }
             }
           }
@@ -33,7 +33,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:beech_forest": {
+    "tree_and_geo:caverns": {
       "conditions": {
         "player": [
           {
@@ -41,7 +41,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:beech_forest"
+                "biomes": "tree_and_geo:caverns"
               }
             }
           }
@@ -49,7 +49,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:caverns": {
+    "tree_and_geo:new_pale_garden": {
       "conditions": {
         "player": [
           {
@@ -57,7 +57,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:caverns"
+                "biomes": "tree_and_geo:new_pale_garden"
               }
             }
           }
@@ -65,7 +65,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:cold_river": {
+    "tree_and_geo:bayou": {
       "conditions": {
         "player": [
           {
@@ -73,7 +73,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:cold_river"
+                "biomes": "tree_and_geo:bayou"
               }
             }
           }
@@ -81,7 +81,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:coniferous_forest": {
+    "tree_and_geo:maple_grove": {
       "conditions": {
         "player": [
           {
@@ -89,7 +89,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:coniferous_forest"
+                "biomes": "tree_and_geo:maple_grove"
               }
             }
           }
@@ -97,7 +97,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:lukewarm_river": {
+    "tree_and_geo:marsh": {
       "conditions": {
         "player": [
           {
@@ -105,7 +105,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:lukewarm_river"
+                "biomes": "tree_and_geo:marsh"
               }
             }
           }
@@ -113,7 +113,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:maple_grove": {
+    "tree_and_geo:mushroom_shore": {
       "conditions": {
         "player": [
           {
@@ -121,7 +121,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:maple_grove"
+                "biomes": "tree_and_geo:mushroom_shore"
               }
             }
           }
@@ -129,7 +129,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:marsh": {
+    "tree_and_geo:old_growth_forest": {
       "conditions": {
         "player": [
           {
@@ -137,7 +137,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:marsh"
+                "biomes": "tree_and_geo:old_growth_forest"
               }
             }
           }
@@ -145,7 +145,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:mushroom_shore": {
+    "tree_and_geo:snowy_old_growth_pine_taiga": {
       "conditions": {
         "player": [
           {
@@ -153,7 +153,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:mushroom_shore"
+                "biomes": "tree_and_geo:snowy_old_growth_pine_taiga"
               }
             }
           }
@@ -161,7 +161,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:old_growth_beech_forest": {
+    "tree_and_geo:snowy_old_growth_spruce_taiga": {
       "conditions": {
         "player": [
           {
@@ -169,7 +169,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:old_growth_beech_forest"
+                "biomes": "tree_and_geo:snowy_old_growth_spruce_taiga"
               }
             }
           }
@@ -177,7 +177,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:old_growth_forest": {
+    "tree_and_geo:thicket": {
       "conditions": {
         "player": [
           {
@@ -185,7 +185,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:old_growth_forest"
+                "biomes": "tree_and_geo:thicket"
               }
             }
           }
@@ -193,7 +193,7 @@
       },
       "trigger": "minecraft:location"
     },
-    "world_remoulded:snowy_old_growth_pine_taiga": {
+    "tree_and_geo:oasis": {
       "conditions": {
         "player": [
           {
@@ -201,119 +201,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "biomes": "world_remoulded:snowy_old_growth_pine_taiga"
-              }
-            }
-          }
-        ]
-      },
-      "trigger": "minecraft:location"
-    },
-    "world_remoulded:snowy_old_growth_spruce_taiga": {
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "world_remoulded:snowy_old_growth_spruce_taiga"
-              }
-            }
-          }
-        ]
-      },
-      "trigger": "minecraft:location"
-    },
-    "world_remoulded:sparse_dark_forest": {
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "world_remoulded:sparse_dark_forest"
-              }
-            }
-          }
-        ]
-      },
-      "trigger": "minecraft:location"
-    },
-    "world_remoulded:thicket": {
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "world_remoulded:thicket"
-              }
-            }
-          }
-        ]
-      },
-      "trigger": "minecraft:location"
-    },
-    "world_remoulded:rocky_hills": {
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "world_remoulded:rocky_hills"
-              }
-            }
-          }
-        ]
-      },
-      "trigger": "minecraft:location"
-    },
-    "world_remoulded:snowy_hills": {
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "world_remoulded:snowy_hills"
-              }
-            }
-          }
-        ]
-      },
-      "trigger": "minecraft:location"
-    },
-    "world_remoulded:snowy_thicket": {
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "world_remoulded:snowy_thicket"
-              }
-            }
-          }
-        ]
-      },
-      "trigger": "minecraft:location"
-    },
-    "world_remoulded:warm_river": {
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "world_remoulded:warm_river"
+                "biomes": "tree_and_geo:oasis"
               }
             }
           }
@@ -378,22 +266,6 @@
             "predicate": {
               "location": {
                 "biomes": "minecraft:cold_ocean"
-              }
-            }
-          }
-        ]
-      },
-      "trigger": "minecraft:location"
-    },
-    "minecraft:dark_forest": {
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "minecraft:dark_forest"
               }
             }
           }
@@ -817,22 +689,6 @@
       },
       "trigger": "minecraft:location"
     },
-    "minecraft:pale_garden": {
-      "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "minecraft:pale_garden"
-              }
-            }
-          }
-        ]
-      },
-      "trigger": "minecraft:location"
-    },
     "minecraft:plains": {
       "conditions": {
         "player": [
@@ -897,6 +753,38 @@
       },
       "trigger": "minecraft:location"
     },
+    "tree_and_geo:adansonia_savanna": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "tree_and_geo:adansonia_savanna"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "tree_and_geo:adansonia_savanna_plateau": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "tree_and_geo:adansonia_savanna_plateau"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
     "minecraft:snowy_beach": {
       "conditions": {
         "player": [
@@ -954,6 +842,22 @@
             "predicate": {
               "location": {
                 "biomes": "minecraft:snowy_taiga"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "tree_and_geo:snowy_pine_taiga": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "tree_and_geo:snowy_pine_taiga"
               }
             }
           }
@@ -1050,6 +954,38 @@
             "predicate": {
               "location": {
                 "biomes": "minecraft:taiga"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "tree_and_geo:pine_taiga": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "tree_and_geo:pine_taiga"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "minecraft:dark_forest": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biomes": "minecraft:dark_forest"
               }
             }
           }
@@ -1169,220 +1105,120 @@
   },
   "requirements": [
     [
-      "minecraft:mushroom_fields"
+      "minecraft:mushroom_fields",
+      "tree_and_geo:mushroom_shore"
     ],
     [
-      "minecraft:deep_frozen_ocean"
-    ],
-    [
+      "minecraft:deep_frozen_ocean",
       "minecraft:frozen_ocean"
     ],
     [
-      "minecraft:deep_cold_ocean"
-    ],
-    [
+      "minecraft:deep_cold_ocean",
       "minecraft:cold_ocean"
     ],
     [
-      "minecraft:deep_ocean"
-    ],
-    [
+      "minecraft:deep_ocean",
       "minecraft:ocean"
     ],
     [
-      "minecraft:deep_lukewarm_ocean"
-    ],
-    [
+      "minecraft:deep_lukewarm_ocean",
       "minecraft:lukewarm_ocean"
     ],
     [
       "minecraft:warm_ocean"
     ],
     [
-      "minecraft:stony_shore"
-    ],
-    [
-      "minecraft:swamp"
-    ],
-    [
-      "minecraft:mangrove_swamp"
-    ],
-    [
-      "minecraft:snowy_slopes"
-    ],
-    [
-      "minecraft:snowy_plains"
-    ],
-    [
-      "minecraft:snowy_beach"
-    ],
-    [
-      "minecraft:windswept_gravelly_hills"
-    ],
-    [
-      "minecraft:grove"
-    ],
-    [
-      "minecraft:windswept_hills"
-    ],
-    [
-      "minecraft:snowy_taiga"
-    ],
-    [
-      "minecraft:windswept_forest"
-    ],
-    [
-      "minecraft:taiga"
-    ],
-    [
-      "minecraft:plains"
-    ],
-    [
-      "minecraft:meadow"
-    ],
-    [
+      "minecraft:stony_shore",
+      "minecraft:snowy_beach",
       "minecraft:beach"
     ],
     [
-      "minecraft:forest"
+      "minecraft:swamp",
+      "minecraft:mangrove_swamp",
+      "tree_and_geo:marsh"
     ],
     [
-      "minecraft:old_growth_spruce_taiga"
+      "minecraft:snowy_slopes",
+      "minecraft:grove",
+      "minecraft:meadow",
+      "minecraft:cherry_grove",
+      "tree_and_geo:maple_grove"
     ],
     [
-      "minecraft:flower_forest"
+      "minecraft:snowy_plains",
+      "minecraft:snowy_taiga",
+      "tree_and_geo:snowy_pine_taiga",
+      "minecraft:ice_spikes",
+      "tree_and_geo:snowy_old_growth_pine_taiga",
+      "tree_and_geo:snowy_old_growth_spruce_taiga"
     ],
     [
-      "minecraft:birch_forest"
+      "minecraft:windswept_gravelly_hills",
+      "minecraft:windswept_hills",
+      "minecraft:windswept_forest"
     ],
     [
-      "minecraft:dark_forest"
+      "minecraft:taiga",
+      "tree_and_geo:pine_taiga",
+      "minecraft:old_growth_spruce_taiga",
+      "minecraft:old_growth_pine_taiga"
     ],
     [
-      "minecraft:pale_garden"
+      "minecraft:plains",
+      "tree_and_geo:thicket"
     ],
     [
-      "minecraft:savanna_plateau"
+      "minecraft:forest",
+      "tree_and_geo:old_growth_forest",
+      "minecraft:birch_forest",
+      "minecraft:old_growth_birch_forest"
     ],
     [
-      "minecraft:savanna"
+      "minecraft:flower_forest",
+      "minecraft:sunflower_plains"
     ],
     [
-      "minecraft:jungle"
+      "minecraft:savanna_plateau",
+      "minecraft:savanna",
+      "minecraft:windswept_savanna",
+      "tree_and_geo:adansonia_savanna",
+      "tree_and_geo:adansonia_savanna_plateau"
     ],
     [
-      "minecraft:badlands"
+      "minecraft:jungle",
+      "minecraft:sparse_jungle",
+      "tree_and_geo:rainforest"
+    ],
+    [
+      "minecraft:badlands",
+      "minecraft:wooded_badlands",
+      "minecraft:eroded_badlands"
     ],
     [
       "minecraft:desert"
     ],
     [
-      "minecraft:wooded_badlands"
-    ],
-    [
-      "minecraft:jagged_peaks"
-    ],
-    [
-      "minecraft:stony_peaks"
-    ],
-    [
-      "minecraft:frozen_river"
-    ],
-    [
-      "minecraft:river"
-    ],
-    [
-      "minecraft:ice_spikes"
-    ],
-    [
-      "minecraft:old_growth_pine_taiga"
-    ],
-    [
-      "minecraft:sunflower_plains"
-    ],
-    [
-      "minecraft:old_growth_birch_forest"
-    ],
-    [
-      "minecraft:sparse_jungle"
-    ],
-    [
-      "minecraft:eroded_badlands"
-    ],
-    [
-      "minecraft:windswept_savanna"
-    ],
-    [
-      "minecraft:cherry_grove"
-    ],
-    [
+      "minecraft:jagged_peaks",
+      "minecraft:stony_peaks",
       "minecraft:frozen_peaks"
     ],
     [
-      "minecraft:dripstone_caves"
+      "minecraft:frozen_river",
+      "minecraft:river",
+      "tree_and_geo:bayou",
+      "tree_and_geo:oasis"
     ],
     [
-      "minecraft:lush_caves"
+      "minecraft:dark_forest"
     ],
     [
-      "minecraft:deep_dark"
+      "minecraft:dripstone_caves",
+      "minecraft:lush_caves",
+      "tree_and_geo:new_pale_garden"
     ],
     [
-      "world_remoulded:beech_forest"
-    ],
-    [
-      "world_remoulded:caverns"
-    ],
-    [
-      "world_remoulded:cold_river"
-    ],
-    [
-      "world_remoulded:coniferous_forest"
-    ],
-    [
-      "world_remoulded:lukewarm_river"
-    ],
-    [
-      "world_remoulded:maple_grove"
-    ],
-    [
-      "world_remoulded:marsh"
-    ],
-    [
-      "world_remoulded:mushroom_shore"
-    ],
-    [
-      "world_remoulded:old_growth_beech_forest"
-    ],
-    [
-      "world_remoulded:old_growth_forest"
-    ],
-    [
-      "world_remoulded:rainforest"
-    ],
-    [
-      "world_remoulded:snowy_old_growth_pine_taiga"
-    ],
-    [
-      "world_remoulded:snowy_old_growth_spruce_taiga"
-    ],
-    [
-      "world_remoulded:sparse_dark_forest"
-    ],
-    [
-      "world_remoulded:thicket"
-    ],
-    [
-      "world_remoulded:rocky_hills"
-    ],
-    [
-      "world_remoulded:snowy_hills"
-    ],
-    [
-      "world_remoulded:snowy_thicket"
-    ],
-    [
-      "world_remoulded:warm_river"
+      "minecraft:deep_dark",
+      "tree_and_geo:caverns"
     ]
   ],
   "rewards": {

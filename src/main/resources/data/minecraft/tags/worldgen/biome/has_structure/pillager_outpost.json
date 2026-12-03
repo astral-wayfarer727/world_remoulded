@@ -1,9 +1,12 @@
 {
-  "replace": false,
+  "replace": true,
   "values": [
-    "world_remoulded:snowy_hills",
-    "world_remoulded:snowy_thicket",
-    "world_remoulded:snowy_old_growth_pine_taiga",
-    "world_remoulded:snowy_old_growth_spruce_taiga"
+    "tree_and_geo:thicket",
+    "tree_and_geo:adansonia_savanna",
+    "minecraft:desert",
+    "minecraft:plains",
+    "minecraft:savanna",
+    "minecraft:snowy_plains",
+    "minecraft:grove"
   ]
 }

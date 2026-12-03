@@ -1,8 +1,7 @@
 {
   "replace": false,
   "values": [
-    "world_remoulded:warm_river",
-    "world_remoulded:lukewarm_river",
-    "world_remoulded:cold_river"
+    "tree_and_geo:oasis",
+    "tree_and_geo:bayou"
   ]
 }

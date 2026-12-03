@@ -1,0 +1,13 @@
+{
+  "asset_id": "tree_and_geo:mountain_range",
+  "author": {
+    "color": "gray",
+    "translate": "painting.tree_and_geo.mountain_range.author"
+  },
+  "title": {
+    "color": "yellow",
+    "translate": "painting.tree_and_geo.mountain_range.title"
+  },
+  "height": 3,
+  "width": 4
+}

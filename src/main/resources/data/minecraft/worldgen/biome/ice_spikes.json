@@ -51,8 +51,8 @@
       "minecraft:disk_gravel"
     ],
     [
-      "world_remoulded:frozen_caves_floor_placed",
-      "world_remoulded:frozen_caves_ceiling_placed"
+      "tree_and_geo:frozen_caves_floor_placed",
+      "tree_and_geo:frozen_caves_ceiling_placed"
     ],
     [
       "minecraft:spring_water"

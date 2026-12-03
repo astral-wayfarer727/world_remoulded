@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/custom_fence_post",
-  "textures": {
-    "particle": "world_remoulded:block/mushroom_fence_particle",
-    "texture": "world_remoulded:block/mushroom_fence"
-  }
-}

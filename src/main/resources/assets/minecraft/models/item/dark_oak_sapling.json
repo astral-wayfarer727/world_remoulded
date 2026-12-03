@@ -1,6 +1,6 @@
 {
     "parent": "minecraft:item/generated",
     "textures": {
-        "layer0": "world_remoulded:item/dark_oak_tree_seed"
+        "layer0": "tree_and_geo:item/dark_oak_tree_seed"
     }
 }

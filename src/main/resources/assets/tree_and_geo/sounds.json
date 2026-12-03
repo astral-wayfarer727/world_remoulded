@@ -1,0 +1,10 @@
+{
+  "canopy": {
+    "sounds": [
+      {
+        "name": "tree_and_geo:canopy",
+        "stream": true
+      }
+    ]
+  }
+}

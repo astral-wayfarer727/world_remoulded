@@ -21,7 +21,7 @@
   "effects": {
     "foliage_color": "#9e814d",
     "grass_color": "#90814d",
-    "water_color": "#45adf2"
+    "water_color": "#43d5ee"
   },
   "features": [
     [],
@@ -63,15 +63,15 @@
       "minecraft:disk_gravel"
     ],
     [
-      "world_remoulded:red_arid_caves_ceiling_placed",
-      "world_remoulded:red_arid_caves_floor_placed"
+      "tree_and_geo:red_arid_caves_ceiling_placed",
+      "tree_and_geo:red_arid_caves_floor_placed"
     ],
     [
       "minecraft:spring_lava"
     ],
     [
       "minecraft:glow_lichen",
-      "world_remoulded:trees_desert",
+      "tree_and_geo:trees_desert",
       "minecraft:patch_grass_badlands",
       "minecraft:patch_dry_grass_badlands",
       "minecraft:patch_dead_bush_badlands",

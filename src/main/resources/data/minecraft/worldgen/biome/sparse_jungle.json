@@ -24,8 +24,8 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "world_remoulded:lapis_geode",
-      "world_remoulded:andesite_rock"
+      "tree_and_geo:lapis_geode",
+      "tree_and_geo:andesite_rock"
     ],
     [],
     [],
@@ -68,7 +68,7 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane_desert",
-      "world_remoulded:patch_white_rose",
+      "tree_and_geo:patch_white_rose",
       "minecraft:patch_firefly_bush_near_water",
       "minecraft:vines",
       "minecraft:patch_melon_sparse"

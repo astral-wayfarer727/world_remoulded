@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:desert"
+  ],
+  "replacement": "tree_and_geo:oasis",
+  "parameters": {
+    "weirdness": {
+      "min_inclusive": -0.05,
+      "max_inclusive": 0.05
+    }
+  }
+}

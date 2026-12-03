@@ -17,8 +17,8 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "world_remoulded:emerald_geode",
-      "world_remoulded:tuff_rock"
+      "tree_and_geo:emerald_geode",
+      "tree_and_geo:tuff_rock"
     ],
     [],
     [],
@@ -27,7 +27,7 @@
       "minecraft:ore_dirt",
       "minecraft:ore_gravel",
       "minecraft:ore_tuff",
-      "world_remoulded:ore_tuff_upper",
+      "tree_and_geo:ore_tuff_upper",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -65,7 +65,7 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_pumpkin",
-      "world_remoulded:patch_light_blue_rose",
+      "tree_and_geo:patch_light_blue_rose",
       "minecraft:patch_sugar_cane"
     ],
     [

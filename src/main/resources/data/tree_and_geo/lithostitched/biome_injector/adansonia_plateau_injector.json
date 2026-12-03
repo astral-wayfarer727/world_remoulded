@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:savanna_plateau"
+  ],
+  "replacement": "tree_and_geo:adansonia_savanna_plateau",
+  "parameters": {
+    "weirdness": {
+      "min_inclusive": -2.0,
+      "max_inclusive": -0.0
+    }
+  }
+}

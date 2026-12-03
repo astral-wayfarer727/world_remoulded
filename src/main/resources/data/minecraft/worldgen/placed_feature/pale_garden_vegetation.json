@@ -1,0 +1,16 @@
+{
+  "feature": "minecraft:pale_garden_vegetation",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 32
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:surface_water_depth_filter",
+      "max_water_depth": 0
+    }
+  ]
+}

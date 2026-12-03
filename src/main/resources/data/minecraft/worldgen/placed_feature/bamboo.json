@@ -3,9 +3,9 @@
   "placement": [
     {
       "type": "minecraft:noise_based_count",
-      "noise_factor": 10.0,
-      "noise_offset": 0.6,
-      "noise_to_count_ratio": 10
+      "noise_factor": 30.0,
+      "noise_offset": -0.4,
+      "noise_to_count_ratio": 16.0
     },
     {
       "type": "minecraft:in_square"
@@ -13,6 +13,23 @@
     {
       "type": "minecraft:heightmap",
       "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_blocks",
+        "offset": [
+          0,
+          -1,
+          0
+        ],
+        "blocks": [
+          "minecraft:dirt",
+          "minecraft:grass_block",
+          "minecraft:podzol",
+          "minecraft:coarse_dirt"
+        ]
+      }
     },
     {
       "type": "minecraft:biome"

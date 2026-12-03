@@ -23,7 +23,7 @@
     ],
     [
       "minecraft:amethyst_geode",
-      "world_remoulded:granite_rock"
+      "tree_and_geo:granite_rock"
     ],
     [],
     [],
@@ -54,8 +54,8 @@
       "minecraft:disk_clay"
     ],
     [
-      "world_remoulded:dirt_caves_ceiling_placed",
-      "world_remoulded:dirt_caves_floor_placed"
+      "tree_and_geo:dirt_caves_ceiling_placed",
+      "tree_and_geo:dirt_caves_floor_placed"
     ],
     [
       "minecraft:spring_water",
@@ -64,13 +64,13 @@
     [
       "minecraft:glow_lichen",
       "minecraft:patch_tall_grass",
-      "world_remoulded:trees_dense_savanna",
+      "minecraft:trees_savanna",
       "minecraft:flower_warm",
       "minecraft:patch_grass_savanna",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_pumpkin",
-      "world_remoulded:patch_white_rose",
+      "tree_and_geo:patch_white_rose",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_firefly_bush_near_water"
     ],

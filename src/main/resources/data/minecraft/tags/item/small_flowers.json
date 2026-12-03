@@ -1,12 +1,12 @@
 {
   "replace": false,
   "values": [
-    "world_remoulded:red_rose",
-    "world_remoulded:orange_rose",
-    "world_remoulded:lime_rose",
-    "world_remoulded:light_blue_rose",
-    "world_remoulded:purple_rose",
-    "world_remoulded:pink_rose",
-    "world_remoulded:white_rose"
+    "tree_and_geo:red_rose",
+    "tree_and_geo:orange_rose",
+    "tree_and_geo:lime_rose",
+    "tree_and_geo:light_blue_rose",
+    "tree_and_geo:purple_rose",
+    "tree_and_geo:pink_rose",
+    "tree_and_geo:white_rose"
   ]
 }

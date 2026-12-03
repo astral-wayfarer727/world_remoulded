@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "world_remoulded:flowering_oak_leaves"
+    "tree_and_geo:flowering_oak_leaves",
+    "tree_and_geo:blooming_oak_leaves"
   ]
 }

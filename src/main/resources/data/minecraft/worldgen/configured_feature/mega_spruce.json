@@ -22,14 +22,18 @@
       }
     },
     "foliage_placer": {
-      "type": "minecraft:mega_pine_foliage_placer",
+      "type": "tree_and_geo:mega_spruce_foliage_placer",
       "crown_height": {
         "type": "minecraft:uniform",
-        "max_inclusive": 22,
-        "min_inclusive": 18
+        "max_inclusive": 24,
+        "min_inclusive": 22
       },
       "offset": 3,
-      "radius": 1
+      "radius": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 1,
+        "min_inclusive": 0
+      }
     },
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",
@@ -52,9 +56,9 @@
     },
     "trunk_placer": {
       "type": "minecraft:giant_trunk_placer",
-      "base_height": 24,
-      "height_rand_a": 4,
-      "height_rand_b": 4
+      "base_height": 26,
+      "height_rand_a": 2,
+      "height_rand_b": 1
     },
     "trunk_provider": {
       "type": "minecraft:simple_state_provider",

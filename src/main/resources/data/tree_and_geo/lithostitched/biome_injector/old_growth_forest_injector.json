@@ -1,0 +1,22 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:forest"
+  ],
+  "replacement": "tree_and_geo:old_growth_forest",
+  "parameters": {
+    "humidity": {
+      "min_inclusive": 0.05,
+      "max_inclusive": 1.0
+    },
+    "weirdness": {
+      "min_inclusive": -2.0,
+      "max_inclusive": 0.0
+    },
+    "temperature": {
+      "min_inclusive": -0.2,
+      "max_inclusive": 2.0
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "location": "tree_and_geo:frozen_dungeon/frozen_dungeon_z",
+        "processors": "tree_and_geo:frozen_dungeon_detailing",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "tree_and_geo:frozen_dungeon/frozen_dungeon_s",
+        "processors": "tree_and_geo:frozen_dungeon_detailing",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "tree_and_geo:frozen_dungeon/frozen_dungeon_sp",
+        "processors": "tree_and_geo:frozen_dungeon_detailing",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "tree_and_geo:frozen_dungeon/frozen_dungeon_st",
+        "processors": "tree_and_geo:frozen_dungeon_detailing",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

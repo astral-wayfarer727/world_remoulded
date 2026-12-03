@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:swamp"
+  ],
+  "replacement": "tree_and_geo:marsh",
+  "parameters": {
+    "temperature": {
+      "min_inclusive": -2.0,
+      "max_inclusive": -0.2
+    }
+  }
+}

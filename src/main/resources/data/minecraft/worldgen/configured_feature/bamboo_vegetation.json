@@ -8,7 +8,7 @@
     "features": [
       {
         "chance": 0.05,
-        "feature": "world_remoulded:fancy_jungle_tree_checked"
+        "feature": "tree_and_geo:fancy_jungle_tree_checked"
       },
       {
         "chance": 0.15,

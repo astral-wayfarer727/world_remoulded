@@ -1,12 +1,18 @@
 {
   "replace": false,
   "values": [
-    "world_remoulded:potted_red_rose",
-    "world_remoulded:potted_orange_rose",
-    "world_remoulded:potted_lime_rose",
-    "world_remoulded:potted_light_blue_rose",
-    "world_remoulded:potted_purple_rose",
-    "world_remoulded:potted_pink_rose",
-    "world_remoulded:potted_white_rose"
+    "tree_and_geo:potted_red_rose",
+    "tree_and_geo:potted_orange_rose",
+    "tree_and_geo:potted_lime_rose",
+    "tree_and_geo:potted_light_blue_rose",
+    "tree_and_geo:potted_purple_rose",
+    "tree_and_geo:potted_pink_rose",
+    "tree_and_geo:potted_white_rose",
+    "tree_and_geo:potted_beech_sapling",
+    "tree_and_geo:potted_copper_beech_sapling",
+    "tree_and_geo:potted_maple_sapling",
+    "tree_and_geo:potted_pine_sapling",
+    "tree_and_geo:potted_open_birch_sapling",
+    "tree_and_geo:potted_columnar_oak_sapling"
   ]
 }

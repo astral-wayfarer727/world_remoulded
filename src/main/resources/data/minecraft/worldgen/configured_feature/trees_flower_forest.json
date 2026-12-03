@@ -1,19 +1,31 @@
 {
   "type": "minecraft:random_selector",
   "config": {
-    "default": "world_remoulded:flower_oak_bees_0002_leaf_litter",
+    "default": "tree_and_geo:fancy_flower_oak_bees_0002_checked",
     "features": [
       {
         "chance": 0.275,
-        "feature": "world_remoulded:open_beech_checked"
+        "feature": "tree_and_geo:open_beech_checked"
       },
       {
         "chance": 0.15,
-        "feature": "world_remoulded:flower_oak_bush"
+        "feature": "tree_and_geo:flower_oak_bush"
       },
       {
-        "chance": 0.3,
-        "feature": "world_remoulded:fancy_flower_oak_checked"
+        "chance": 0.15,
+        "feature": "tree_and_geo:flower_oak_checked"
+      },
+      {
+        "chance": 0.1,
+        "feature": "tree_and_geo:mega_flower_oak_checked"
+      },
+      {
+        "chance": 0.0125,
+        "feature": "minecraft:fallen_oak_tree"
+      },
+      {
+        "chance": 0.00625,
+        "feature": "tree_and_geo:fallen_beech_tree"
       }
     ]
   }

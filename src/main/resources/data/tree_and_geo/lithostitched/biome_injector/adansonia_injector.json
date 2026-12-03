@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:savanna"
+  ],
+  "replacement": "tree_and_geo:adansonia_savanna",
+  "parameters": {
+    "weirdness": {
+      "min_inclusive": -2.0,
+      "max_inclusive": -0.0
+    }
+  }
+}

@@ -1,25 +1,49 @@
 {
   "type": "minecraft:canyon",
   "config": {
+    "debug_settings": {
+      "air_state": {
+        "Name": "minecraft:warped_button",
+        "Properties": {
+          "face": "wall",
+          "facing": "north",
+          "powered": "false"
+        }
+      },
+      "barrier_state": {
+        "Name": "minecraft:glass"
+      },
+      "lava_state": {
+        "Name": "minecraft:orange_stained_glass"
+      },
+      "water_state": {
+        "Name": "minecraft:candle",
+        "Properties": {
+          "candles": "1",
+          "lit": "false",
+          "waterlogged": "false"
+        }
+      }
+    },
     "lava_level": {
       "above_bottom": 8
     },
-    "probability": 0.015,
+    "probability": 0.0425,
     "replaceable": "#minecraft:overworld_carver_replaceables",
     "shape": {
       "distance_factor": {
         "type": "minecraft:uniform",
-        "max_exclusive": 1.5,
-        "min_inclusive": 0.75
+        "max_exclusive": 1.25,
+        "min_inclusive": 0.85
       },
       "horizontal_radius_factor": {
         "type": "minecraft:uniform",
-        "max_exclusive": 1.75,
-        "min_inclusive": 0.75
+        "max_exclusive": 1.25,
+        "min_inclusive": 0.85
       },
       "thickness": {
         "type": "minecraft:trapezoid",
-        "max": 10.0,
+        "max": 8.0,
         "min": 0.0,
         "plateau": 2.0
       },
@@ -33,14 +57,14 @@
       "min_inclusive": -0.125
     },
     "y": {
-      "type": "minecraft:uniform",
+      "type": "minecraft:biased_to_bottom",
       "max_inclusive": {
-        "absolute": 32
+        "absolute": 80
       },
       "min_inclusive": {
-        "above_bottom": 8
+        "above_bottom": 36
       }
     },
-    "yScale": 3.5
+    "yScale": 3.0
   }
 }

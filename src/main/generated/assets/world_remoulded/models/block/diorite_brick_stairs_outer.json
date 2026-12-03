@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/outer_stairs",
-  "textures": {
-    "bottom": "world_remoulded:block/diorite_bricks",
-    "side": "world_remoulded:block/diorite_bricks",
-    "top": "world_remoulded:block/diorite_bricks"
-  }
-}

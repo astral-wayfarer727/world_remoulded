@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/custom_fence_inventory",
+  "textures": {
+    "texture": "tree_and_geo:block/mushroom_fence"
+  }
+}

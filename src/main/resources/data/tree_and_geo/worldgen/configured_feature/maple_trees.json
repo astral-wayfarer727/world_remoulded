@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "tree_and_geo:maple_checked",
+    "features": [
+      {
+        "chance": 0.25,
+        "feature": "tree_and_geo:dark_maple_checked"
+      },
+      {
+        "chance": 0.05,
+        "feature": "tree_and_geo:small_cherry_tree_checked"
+      },
+      {
+        "chance": 0.0125,
+        "feature": "tree_and_geo:fallen_maple_tree"
+      },
+      {
+        "chance": 0.00625,
+        "feature": "tree_and_geo:fallen_cherry_tree"
+      }
+    ]
+  }
+}

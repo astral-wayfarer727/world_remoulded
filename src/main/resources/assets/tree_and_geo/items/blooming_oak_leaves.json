@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "tree_and_geo:block/blooming_oak_leaves",
+    "tints": [
+      {
+        "type": "constant",
+        "value": 4764952
+      }
+    ]
+  }
+}

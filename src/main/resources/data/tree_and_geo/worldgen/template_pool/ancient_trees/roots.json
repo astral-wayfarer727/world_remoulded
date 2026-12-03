@@ -1,0 +1,41 @@
+{
+  "fallback": "tree_and_geo:ancient_trees/ancient_root_end",
+  "elements": [
+    {
+      "weight": 15,
+      "element": {
+        "location": "tree_and_geo:roots/ancient_root_a",
+        "processors": "tree_and_geo:root_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "tree_and_geo:roots/ancient_root_b",
+        "processors": "tree_and_geo:root_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 15,
+      "element": {
+        "location": "tree_and_geo:roots/ancient_root_c",
+        "processors": "tree_and_geo:root_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "tree_and_geo:roots/ancient_root_end",
+        "processors": "tree_and_geo:root_decay",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

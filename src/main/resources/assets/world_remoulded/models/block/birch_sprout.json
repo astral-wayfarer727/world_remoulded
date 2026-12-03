@@ -1,6 +1,0 @@
-{
-    "parent": "minecraft:block/cross",
-    "textures": {
-        "cross": "world_remoulded:block/birch_sprout"
-    }
-}

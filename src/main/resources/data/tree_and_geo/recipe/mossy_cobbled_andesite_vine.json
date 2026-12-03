@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "tree_and_geo:cobbled_andesite",
+    "minecraft:vine"
+  ],
+  "result": {
+    "count": 1,
+    "id": "tree_and_geo:mossy_cobbled_andesite"
+  }
+}

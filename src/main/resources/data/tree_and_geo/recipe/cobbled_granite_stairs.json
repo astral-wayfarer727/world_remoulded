@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "tree_and_geo:cobbled_granite"
+  },
+  "result": {
+    "id": "tree_and_geo:cobbled_granite_stairs",
+    "count": 4
+  }
+}

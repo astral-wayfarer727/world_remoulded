@@ -54,8 +54,8 @@
       "minecraft:disk_gravel"
     ],
     [
-      "world_remoulded:mushroom_caves_floor_placed",
-      "world_remoulded:mushroom_caves_vegetation"
+      "tree_and_geo:mushroom_caves_floor_placed",
+      "tree_and_geo:mushroom_caves_vegetation"
     ],
     [
       "minecraft:spring_water",
@@ -63,13 +63,13 @@
     ],
     [
       "minecraft:glow_lichen",
-      "world_remoulded:extra_glow_lichen",
+      "tree_and_geo:extra_glow_lichen",
       "minecraft:mushroom_island_vegetation",
-      "world_remoulded:patch_tall_mycelium_roots",
-      "world_remoulded:patch_mycelium_roots",
-      "world_remoulded:random_mushroom_patch",
+      "tree_and_geo:patch_tall_mycelium_roots",
+      "tree_and_geo:patch_mycelium_roots",
+      "tree_and_geo:random_mushroom_patch",
       "minecraft:patch_sugar_cane_desert",
-      "world_remoulded:patch_purple_rose"
+      "tree_and_geo:patch_purple_rose"
     ],
     [
       "minecraft:freeze_top_layer"

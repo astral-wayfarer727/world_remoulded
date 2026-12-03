@@ -5,11 +5,11 @@
     "features": [
       {
         "chance": 0.2,
-        "feature": "world_remoulded:swamp_oak_checked"
+        "feature": "tree_and_geo:swamp_oak_checked"
       },
       {
         "chance": 0.1,
-        "feature": "world_remoulded:fancy_jungle_tree_checked"
+        "feature": "tree_and_geo:fancy_jungle_tree_checked"
       },
       {
         "chance": 0.025,

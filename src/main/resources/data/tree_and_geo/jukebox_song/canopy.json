@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "item.tree_and_geo.music_disc_canopy.desc"
+  },
+  "length_in_seconds": 260.0,
+  "sound_event": "tree_and_geo:canopy"
+}

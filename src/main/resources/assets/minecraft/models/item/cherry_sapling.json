@@ -1,6 +1,6 @@
 {
     "parent": "minecraft:item/generated",
     "textures": {
-        "layer0": "world_remoulded:item/cherry_tree_seed"
+        "layer0": "tree_and_geo:item/cherry_tree_seed"
     }
 }

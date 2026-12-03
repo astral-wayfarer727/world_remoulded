@@ -25,7 +25,7 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "world_remoulded:emerald_geode"
+      "tree_and_geo:emerald_geode"
     ],
     [],
     [],
@@ -57,8 +57,8 @@
     ],
     [
       "minecraft:ore_infested",
-      "world_remoulded:frozen_caves_floor_placed",
-      "world_remoulded:frozen_caves_ceiling_placed"
+      "tree_and_geo:frozen_caves_floor_placed",
+      "tree_and_geo:frozen_caves_ceiling_placed"
     ],
     [
       "minecraft:spring_water"

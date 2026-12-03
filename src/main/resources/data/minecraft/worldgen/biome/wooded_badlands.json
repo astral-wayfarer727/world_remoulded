@@ -21,7 +21,7 @@
   "effects": {
     "foliage_color": "#9e814d",
     "grass_color": "#90814d",
-    "water_color": "#3f76e4"
+    "water_color": "#43d5ee"
   },
   "features": [
     [],
@@ -61,8 +61,8 @@
       "minecraft:disk_clay"
     ],
     [
-      "world_remoulded:red_arid_caves_ceiling_placed",
-      "world_remoulded:red_arid_caves_floor_placed"
+      "tree_and_geo:red_arid_caves_ceiling_placed",
+      "tree_and_geo:red_arid_caves_floor_placed"
     ],
     [
       "minecraft:spring_water"

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": "tree_and_geo:granite_bricks",
+  "result": {
+    "id": "tree_and_geo:cracked_granite_bricks"
+  }
+}

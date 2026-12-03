@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_custom_fence_gate_open",
+  "textures": {
+    "particle": "tree_and_geo:block/mushroom_fence_particle",
+    "texture": "tree_and_geo:block/mushroom_fence_gate"
+  }
+}

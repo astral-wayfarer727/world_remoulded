@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:fossil",
+  "config": {
+    "fossil_processors": "tree_and_geo:ocean_arch_placer",
+    "fossil_structures": [
+      "tree_and_geo:arch/small_arch_0",
+      "tree_and_geo:arch/small_arch_22",
+      "tree_and_geo:arch/small_arch_45",
+      "tree_and_geo:arch/medium_arch_0",
+      "tree_and_geo:arch/medium_arch_22",
+      "tree_and_geo:arch/medium_arch_45",
+      "tree_and_geo:arch/large_arch_0",
+      "tree_and_geo:arch/large_arch_22",
+      "tree_and_geo:arch/large_arch_45",
+      "tree_and_geo:arch/mega_arch_0",
+      "tree_and_geo:arch/mega_arch_22",
+      "tree_and_geo:arch/mega_arch_45"
+    ],
+    "max_empty_corners_allowed": 4,
+    "overlay_processors": "tree_and_geo:ocean_arch_overlay",
+    "overlay_structures": [
+      "tree_and_geo:arch/small_arch_0",
+      "tree_and_geo:arch/small_arch_22",
+      "tree_and_geo:arch/small_arch_45",
+      "tree_and_geo:arch/medium_arch_0",
+      "tree_and_geo:arch/medium_arch_22",
+      "tree_and_geo:arch/medium_arch_45",
+      "tree_and_geo:arch/large_arch_0",
+      "tree_and_geo:arch/large_arch_22",
+      "tree_and_geo:arch/large_arch_45",
+      "tree_and_geo:arch/mega_arch_0",
+      "tree_and_geo:arch/mega_arch_22",
+      "tree_and_geo:arch/mega_arch_45"
+    ]
+  }
+}

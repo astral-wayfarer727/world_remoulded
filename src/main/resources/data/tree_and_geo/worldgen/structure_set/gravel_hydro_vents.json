@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "tree_and_geo:gravel_hydro_vent",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "salt": 287356882,
+    "spacing": 12,
+    "separation": 4,
+    "type": "minecraft:random_spread"
+  }
+}

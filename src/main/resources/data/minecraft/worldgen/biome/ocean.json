@@ -41,7 +41,7 @@
     ],
     [],
     [
-      "world_remoulded:ocean_arch_placed"
+      "tree_and_geo:ocean_arch_placed"
     ],
     [],
     [
@@ -80,8 +80,8 @@
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_firefly_bush_near_water",
-      "world_remoulded:seagrass_moderate",
-      "world_remoulded:tall_seagrass_sparse"
+      "tree_and_geo:seagrass_moderate",
+      "tree_and_geo:tall_seagrass_sparse"
     ],
     [
       "minecraft:freeze_top_layer"

@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "world_remoulded:adansonia_savanna",
-    "world_remoulded:adansonia_savanna_plateau"
+    "tree_and_geo:adansonia_savanna",
+    "tree_and_geo:adansonia_savanna_plateau"
   ]
 }

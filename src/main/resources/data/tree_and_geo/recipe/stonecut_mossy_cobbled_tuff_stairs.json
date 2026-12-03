@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "tree_and_geo:mossy_cobbled_tuff",
+  "result": {
+    "id": "tree_and_geo:mossy_cobbled_tuff_stairs"
+  }
+}

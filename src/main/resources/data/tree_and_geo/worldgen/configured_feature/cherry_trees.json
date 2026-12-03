@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "minecraft:cherry_checked",
+    "features": [
+      {
+        "chance": 0.15,
+        "feature": "tree_and_geo:maple_checked"
+      },
+      {
+        "chance": 0.3,
+        "feature": "tree_and_geo:small_cherry_tree_checked"
+      },
+      {
+        "chance": 0.25,
+        "feature": "minecraft:cherry_bees_005"
+      },
+      {
+        "chance": 0.0125,
+        "feature": "tree_and_geo:fallen_cherry_tree"
+      },
+      {
+        "chance": 0.00625,
+        "feature": "tree_and_geo:fallen_maple_tree"
+      }
+    ]
+  }
+}

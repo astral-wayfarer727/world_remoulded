@@ -1,10 +1,9 @@
 {
   "replace": false,
   "values": [
-    "world_remoulded:snowy_old_growth_pine_taiga",
-    "world_remoulded:snowy_old_growth_spruce_taiga",
-    "world_remoulded:snowy_hills",
-    "world_remoulded:snowy_thicket",
-    "world_remoulded:cold_river"
+    "tree_and_geo:marsh",
+    "tree_and_geo:snowy_pine_taiga",
+    "tree_and_geo:snowy_old_growth_pine_taiga",
+    "tree_and_geo:snowy_old_growth_spruce_taiga"
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:snowy_slopes"
+  ],
+  "replacement": "tree_and_geo:thicket",
+  "parameters": {
+    "temperature": {
+      "min_inclusive": -0.2,
+      "max_inclusive": 2.0
+    }
+  }
+}

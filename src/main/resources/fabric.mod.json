@@ -1,32 +1,32 @@
 {
 	"schemaVersion": 1,
-	"id": "world_remoulded",
+	"id": "tree_and_geo",
 	"version": "${version}",
-	"name": "World Remoulded",
-	"description": "Bringing back whimsical World Gen, along with other changes intended to be played as a part of Minecraft Reshaped",
+	"name": "Treevamped & Geoverhauled",
+	"description": "Enriching the world with improved trees and foliage, synergising the different stone types to different climates and making cave exploration fun once more!",
 	"authors": [
 		"Astral Wayfarer"
 	],
 	"contact": {
-		"homepage": "https://modrinth.com/mod/world-remoulded",
-		"sources": "https://github.com/astral-wayfarer727/world_remoulded"
+		"homepage": "https://modrinth.com/mod/treevamped_&_geoverhauled",
+		"sources": "https://github.com/astral-wayfarer727/tree_&_geo"
 	},
 	"license": "MIT",
-	"icon": "assets/world_remoulded/icon.png",
+	"icon": "assets/tree_and_geo/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"astro.worldremoulded.WorldRemoulded"
+			"astro.treeandgeo.TreeAndGeo"
 		],
 		"fabric-datagen": [
-			"astro.worldremoulded.datagen.WorldRemouldedDataGenerator"
+			"astro.treeandgeo.datagen.TreeAndGeoDataGenerator"
 		],
 		"client": [
-			"astro.worldremoulded.WorldRemouldedClient"
+			"astro.treeandgeo.TreeAndGeoClient"
 		]
 	},
 	"mixins": [
-		"world_remoulded.mixins.json"
+		"tree_and_geo.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.19.2",

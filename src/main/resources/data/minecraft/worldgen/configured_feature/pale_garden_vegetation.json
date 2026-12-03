@@ -4,24 +4,12 @@
     "default": "minecraft:pale_oak_checked",
     "features": [
       {
-        "chance": 0.1,
-        "feature": "minecraft:pale_oak_creaking_checked"
-      },
-      {
-        "chance": 0.1,
-        "feature": "minecraft:dark_oak_leaf_litter"
-      },
-      {
-        "chance": 0.1,
-        "feature": "world_remoulded:small_dark_oak_checked"
-      },
-      {
         "chance": 0.3,
-        "feature": "world_remoulded:small_pale_oak_checked"
+        "feature": "tree_and_geo:small_pale_oak_checked"
       },
       {
         "chance": 0.2,
-        "feature": "world_remoulded:pale_oak_bush"
+        "feature": "tree_and_geo:pale_oak_bush"
       }
     ]
   }

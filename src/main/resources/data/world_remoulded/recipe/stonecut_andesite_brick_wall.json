@@ -1,7 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "world_remoulded:andesite_bricks",
-  "result": {
-    "id": "world_remoulded:andesite_brick_wall"
-  }
-}

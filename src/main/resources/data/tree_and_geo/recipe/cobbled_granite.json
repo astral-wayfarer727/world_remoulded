@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "tree_and_geo:cobbled_diorite",
+    "minecraft:quartz"
+  ],
+  "result": {
+    "count": 1,
+    "id": "tree_and_geo:cobbled_granite"
+  }
+}

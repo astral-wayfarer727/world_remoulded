@@ -9,7 +9,7 @@
     },
     "minecraft:gameplay/increased_fire_burnout": true,
     "minecraft:visual/sky_color": "#5BBFDF",
-    "minecraft:visual/water_fog_color": "#232317",
+    "minecraft:visual/water_fog_color": "#131A1E",
     "minecraft:visual/water_fog_end_distance": {
       "argument": 0.85,
       "modifier": "multiply"
@@ -23,9 +23,9 @@
   "downfall": 0.9,
   "effects": {
     "dry_foliage_color": "#7b5334",
-    "foliage_color": "#6A7039",
-    "grass_color_modifier": "swamp",
-    "water_color": "#617b64"
+    "foliage_color": "#3D963D",
+    "grass_color": "#569649",
+    "water_color": "#4F78A5"
   },
   "features": [
     [],
@@ -44,8 +44,6 @@
     [
       "minecraft:ore_dirt",
       "minecraft:ore_gravel",
-      "minecraft:ore_andesite_upper",
-      "minecraft:ore_andesite_lower",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -66,8 +64,8 @@
       "minecraft:disk_clay"
     ],
     [
-      "world_remoulded:dirt_caves_ceiling_placed",
-      "world_remoulded:dirt_caves_floor_placed"
+      "tree_and_geo:dirt_caves_ceiling_placed",
+      "tree_and_geo:dirt_caves_floor_placed"
     ],
     [
       "minecraft:spring_water",
@@ -77,7 +75,7 @@
       "minecraft:glow_lichen",
       "minecraft:trees_swamp",
       "minecraft:flower_swamp",
-      "world_remoulded:swamp_mud_patch_placed",
+      "tree_and_geo:swamp_mud_patch_placed",
       "minecraft:patch_grass_normal",
       "minecraft:patch_dead_bush",
       "minecraft:patch_waterlily",
@@ -86,7 +84,7 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane_swamp",
-      "world_remoulded:patch_lime_rose",
+      "tree_and_geo:patch_lime_rose",
       "minecraft:patch_firefly_bush_swamp",
       "minecraft:patch_firefly_bush_near_water_swamp",
       "minecraft:seagrass_swamp"
@@ -213,5 +211,5 @@
     "water_ambient": [],
     "water_creature": []
   },
-  "temperature": 0.8
+  "temperature": 0.6
 }

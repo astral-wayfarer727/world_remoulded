@@ -9,11 +9,11 @@
       },
       {
         "chance": 0.3,
-        "feature": "world_remoulded:mangrove_swamp_oak_checked"
+        "feature": "tree_and_geo:fancy_swamp_oak_checked"
       },
       {
         "chance": 0.2,
-        "feature": "world_remoulded:mangrove_jungle_tree_checked"
+        "feature": "tree_and_geo:mangrove_jungle_tree_checked"
       }
     ]
   }

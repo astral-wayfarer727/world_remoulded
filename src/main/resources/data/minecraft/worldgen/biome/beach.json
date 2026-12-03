@@ -49,7 +49,8 @@
     [
       "minecraft:glow_lichen",
       "minecraft:flower_default",
-      "world_remoulded:patch_dry_grass_beach",
+      "tree_and_geo:patch_dry_grass_beach",
+      "minecraft:patch_grass_plain",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane"

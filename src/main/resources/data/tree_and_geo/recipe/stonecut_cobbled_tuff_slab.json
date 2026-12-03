@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "tree_and_geo:cobbled_tuff",
+  "result": {
+    "id": "tree_and_geo:cobbled_tuff_slab",
+    "count": 2
+  }
+}

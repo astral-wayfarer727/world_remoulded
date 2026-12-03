@@ -1,0 +1,18 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:river"
+  ],
+  "replacement": "tree_and_geo:bayou",
+  "parameters": {
+    "temperature": {
+      "min_inclusive": 0.2,
+      "max_inclusive": 0.55
+    },
+    "humidity": {
+      "min_inclusive": 0.125,
+      "max_inclusive": 0.6
+    }
+  }
+}

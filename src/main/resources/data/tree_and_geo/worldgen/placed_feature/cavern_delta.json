@@ -1,0 +1,12 @@
+{
+  "feature": "tree_and_geo:cavern_delta",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 4
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

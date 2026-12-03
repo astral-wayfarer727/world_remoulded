@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/custom_fence_post",
+  "textures": {
+    "particle": "tree_and_geo:block/mushroom_fence_particle",
+    "texture": "tree_and_geo:block/mushroom_fence"
+  }
+}

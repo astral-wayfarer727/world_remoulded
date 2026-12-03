@@ -25,7 +25,7 @@
     ],
     [
       "minecraft:amethyst_geode",
-      "world_remoulded:tuff_rock"
+      "tree_and_geo:tuff_rock"
     ],
     [],
     [],
@@ -34,7 +34,7 @@
       "minecraft:ore_dirt",
       "minecraft:ore_gravel",
       "minecraft:ore_tuff",
-      "world_remoulded:ore_tuff_upper",
+      "tree_and_geo:ore_tuff_upper",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
       "minecraft:ore_iron_upper",
@@ -57,8 +57,8 @@
       "minecraft:disk_gravel"
     ],
     [
-      "world_remoulded:dirt_caves_ceiling_placed",
-      "world_remoulded:dirt_caves_floor_placed"
+      "tree_and_geo:dirt_caves_ceiling_placed",
+      "tree_and_geo:dirt_caves_floor_placed"
     ],
     [
       "minecraft:spring_water"
@@ -75,7 +75,7 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_pumpkin",
-      "world_remoulded:patch_red_rose",
+      "tree_and_geo:patch_red_rose",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_berry_common"
     ],

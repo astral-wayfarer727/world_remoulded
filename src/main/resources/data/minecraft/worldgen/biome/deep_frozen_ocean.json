@@ -19,7 +19,7 @@
     ],
     [
       "minecraft:amethyst_geode",
-      "world_remoulded:diorite_rock"
+      "tree_and_geo:diorite_rock"
     ],
     [],
     [],
@@ -61,9 +61,9 @@
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_firefly_bush_near_water",
-      "world_remoulded:seagrass_moderate",
-      "world_remoulded:tall_seagrass_sparse",
-      "world_remoulded:kelp_moderate"
+      "tree_and_geo:seagrass_moderate",
+      "tree_and_geo:tall_seagrass_sparse",
+      "tree_and_geo:kelp_moderate"
     ],
     [
       "minecraft:freeze_top_layer"

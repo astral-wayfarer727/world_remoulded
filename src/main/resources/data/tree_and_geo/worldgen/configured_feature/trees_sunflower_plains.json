@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "tree_and_geo:flower_oak_checked",
+    "features": [
+      {
+        "chance": 0.166,
+        "feature": "tree_and_geo:small_oak_checked"
+      },
+      {
+        "chance": 0.25,
+        "feature": "tree_and_geo:small_round_birch_checked"
+      },
+      {
+        "chance": 0.1,
+        "feature": "tree_and_geo:round_birch_checked"
+      }
+    ]
+  }
+}

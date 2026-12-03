@@ -25,7 +25,7 @@
       "minecraft:lake_lava_underground"
     ],
     [
-      "world_remoulded:emerald_geode"
+      "tree_and_geo:emerald_geode"
     ],
     [],
     [],
@@ -63,7 +63,7 @@
     ],
     [
       "minecraft:glow_lichen",
-      "world_remoulded:patch_light_blue_rose"
+      "tree_and_geo:patch_light_blue_rose"
     ],
     [
       "minecraft:freeze_top_layer"

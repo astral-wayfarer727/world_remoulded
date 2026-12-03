@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "#  ",
+    "## ",
+    "###"
+  ],
+  "key": {
+    "#": "tree_and_geo:andesite_bricks"
+  },
+  "result": {
+    "id": "tree_and_geo:andesite_brick_stairs",
+    "count": 4
+  }
+}

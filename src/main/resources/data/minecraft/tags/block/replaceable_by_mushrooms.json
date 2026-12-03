@@ -8,7 +8,7 @@
     "minecraft:big_dripleaf",
     "minecraft:big_dripleaf_stem",
     "minecraft:moss_carpet",
-    "world_remoulded:short_mycelium_roots",
-    "world_remoulded:tall_mycelium_roots"
+    "tree_and_geo:short_mycelium_roots",
+    "tree_and_geo:tall_mycelium_roots"
   ]
 }

@@ -61,7 +61,7 @@
     ],
     [
       "minecraft:glow_lichen",
-      "world_remoulded:lush_caves_azalea",
+      "tree_and_geo:lush_caves_azalea",
       "minecraft:patch_tall_grass_2",
       "minecraft:lush_caves_ceiling_vegetation",
       "minecraft:cave_vines",

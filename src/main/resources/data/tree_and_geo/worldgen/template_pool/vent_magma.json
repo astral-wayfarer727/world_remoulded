@@ -1,0 +1,13 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1.0,
+      "element": {
+        "element_type": "feature_pool_element",
+        "feature": "tree_and_geo:vent_magma",
+        "projection": "rigid"
+      }
+    }
+  ]
+}
